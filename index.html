@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FBF6EC">
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#091420">
 <title>Tokyo Family Trip 2027｜東京家族旅行</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Huninn&family=Klee+One:wght@400;600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -720,9 +720,7 @@ body.viewer .mode-badge::before{background:#fff}
   font-family:"Yu Mincho",Georgia,serif;font-weight:700;letter-spacing:.045em;text-shadow:none;
 }
 .page:not(#page-home)>.wrap>.section-title .small{color:#f9dfcd;letter-spacing:.15em;font-size:.875rem}
-.page:not(#page-home)>.wrap>.section-title :is(.btn,.btn.primary){
-  color:var(--ink);background:#fff9ed;border-color:#fff9ed;box-shadow:none;
-}
+
 .page:not(#page-home) :is(.card,.handbook){
   background:var(--journal-paper);border:1px solid var(--journal-line);
   border-radius:12px;box-shadow:0 3px 10px #16354b0d;min-width:0;
@@ -1475,7 +1473,327 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
  #expenseRows td:nth-child(4){grid-column:1/-1;text-align:right}
 }
 </style>
-</head><body>
+<style>
+/* V14  |  Winter evening */
+:root{
+ color-scheme:dark;
+ --night:#091420;--surface:#122334;--raised:#1a3045;--edge:#2a4155;--lit:#f2f7fc;--muted:#a6bfd2;--ice:#7de4db;--sun:#ffd192;--rose:#ffa696;
+ --v8-paper:var(--night);--v8-paper2:#0d1c2b;--v8-surface:var(--surface);--v8-line:var(--edge);--v8-line2:#425e75;
+ --v8-ink:var(--lit);--v8-ink2:#c6d9e8;--v8-muted:var(--muted);--v8-gold:var(--sun);--v8-red:var(--ice);
+ --v8-blue-soft:#19334a;--v8-green-soft:#14393c;--v8-red-soft:#322b36;
+ --v8-serif:var(--v8-sans);--v8-num:var(--digits);--v8-shadow:0 6px 20px #02071120;--v8-shadow-lg:0 12px 24px #02071140;
+ --paper:var(--surface);--cream:var(--night);--ink:var(--lit);--ink2:#c6d9e8;--ink3:var(--muted);--line:var(--edge);--mist:#385e70;
+ --app-bg:var(--night);--app-text:var(--lit);--app-primary:var(--ice);--app-secondary:var(--muted);--app-accent:var(--sun);
+ --sky-l:#18334a;--sakura-l:#302c39;--matcha-l:#153b39;--butter-l:#37332c;--lav-l:#272d4b;
+}
+html{background:var(--night)}
+#night{background:radial-gradient(ellipse 100% 580px at 20% 0,#132d45,transparent 90%),var(--night);color:var(--lit);font-family:var(--v8-sans)}
+#night :is(h1,h2,h3,h4){color:var(--lit);letter-spacing:.015em}
+#night :is(p,li,td,dd,.small,.field,.empty,.mapcredit,.formgrid label){color:#c0d3e2}
+#night :is(a:not(.btn),summary){color:var(--ice);text-underline-offset:3px}
+#night :focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+#night :is(button,.btn,summary){touch-action:manipulation}
+#night .top{background:#091420eb;border-color:#adcce51e;backdrop-filter:blur(20px)}
+#night .brand{gap:10px}
+.fuji-mark{width:49px;height:42px;flex:none;filter:drop-shadow(0 4px 6px #02091488)}
+#night .brand-text b{font:700 1.22rem/1.3 var(--digits);letter-spacing:-.025em;color:#f2f9ff}
+#night .brand-text i{color:var(--ice)}
+#night .btn.header-settings{min-width:42px;width:42px;height:42px;border-radius:14px!important;padding:8px!important;display:grid;place-items:center;background:#172a3c;border:1px solid #34495d}
+.header-settings svg,.wx-head svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+#night .nav{background:#101f30;border-color:#22394d;border-radius:16px}
+#night .nav button{color:var(--muted);border-radius:12px}
+#night .nav button b{color:inherit}
+#night .nav button.active,#night .nav button:hover{color:var(--ice);background:#1c3b48;box-shadow:none}
+#night .bottom{background:#102234f5;border:1px solid #365069;box-shadow:0 8px 30px #02060ec9;min-height:65px;border-radius:22px;align-items:center;gap:3px}
+#night .bottom button{border-radius:15px;color:#a8bfd4;gap:0;justify-content:center}
+#night .bottom button .ico{background:none;width:25px;height:27px}
+#night .bottom button.active{background:#204252;color:var(--ice)}
+#night .bottom button em{font:600 12px/1.5 var(--v8-sans);letter-spacing:.025em}
+#night .page{padding-top:22px}
+#night .page>.wrap>.section-title{background:none;padding:0;border:0;min-height:0;box-shadow:none;overflow:visible;margin:0 0 18px;gap:12px;align-items:center}
+#night .page>.wrap>.section-title::before,#night .section-title h2::after{display:none}
+#night .page>.wrap>.section-title h2{font-size:clamp(1.52rem,3.4vw,2.1rem);font-weight:700;line-height:1.35;letter-spacing:.01em}
+#night .page>.wrap>.section-title>div:first-child{flex-direction:row;align-items:baseline;gap:12px;flex-wrap:wrap}
+#night .page>.wrap>.section-title .small,#night .card>.small:first-child{font:650 .73rem/1.5 var(--digits);letter-spacing:.14em;color:var(--ice);margin:0}
+#night :is(.card,.handbook){border-radius:19px;background:var(--surface);border:1px solid var(--edge);color:var(--lit);box-shadow:var(--v8-shadow)}
+#night .card .card{background:#172c3e}
+#night :is(.btn,.qa-chip,.qa-cur,.qa-plus,.event-menu summary,.chip,.mp-pick){
+  background:#1c3247;color:#e5f2ff;border:1px solid #365168;box-shadow:none;border-radius:13px;letter-spacing:.01em
+}
+#night :is(.btn.primary,.btn.nav-go,.qa-chip.on,.chip.active,.btn.on,.mp-pick){background:var(--ice);color:#072b31;border-color:transparent;box-shadow:none}
+#night :is(.danger,.qa-undo,#walletError){color:var(--rose)}
+#night .btn.danger{background:#402d36;border-color:#603d45}
+#night :is(.btn,.qa-chip,.chip,.tokyo-actions button,.payment-row button):active{transform:scale(.97)}
+@media(hover:hover){#night :is(.btn,.qa-chip,.chip,.tokyo-actions button,.payment-row button):hover{border-color:var(--ice);filter:brightness(1.12)}}
+#night :is(dialog,dialog .actions){background:#112538;color:var(--lit);border-color:#335569}
+#night dialog::backdrop{background:#030b16c7;backdrop-filter:blur(6px)}
+#night :is(input:not([type=checkbox]),select,textarea,.search,#qaAmount){background:#0a1928;color:var(--lit);border-color:#385269;caret-color:var(--ice)}
+#night input::placeholder,#night textarea::placeholder{color:#92aabc}
+#night input[type=checkbox]{accent-color:var(--ice);border-color:#7d9cb2}
+#night input[type=checkbox]:checked{background-color:var(--ice)}
+#night input[type=checkbox]::after{border-color:var(--night)}
+#night .toast{background:#dbf9f6;color:#0f2733;box-shadow:0 5px 30px #0007}
+#night .toast::before{background:#1b716d}
+/* Cover & weather */
+.home-lead{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(365px,1fr);gap:18px}
+#night :is(.tokyo-theme,#weather){border:1px solid #35536d;border-radius:22px;box-shadow:var(--v8-shadow-lg);overflow:hidden}
+#night .tokyo-theme{display:flex;flex-direction:column;background:var(--surface)}
+#night .tokyo-stage{flex:1;aspect-ratio:auto;min-height:315px;width:100%}
+#night .tokyo-stage::after{background:linear-gradient(125deg,#04182b45,transparent 66%),linear-gradient(0deg,#081d3259,transparent 22%)}
+#night .winter-note{color:#ffddb0}
+#night #tokyoTitle{color:#fff8ea;letter-spacing:-.047em}
+#night .tokyo-date{color:#f8fcff;text-shadow:0 1px 6px #04243f}
+#tripStatus{position:absolute;top:calc(100% + 10px);left:0;font:600 clamp(.76rem,1.8cqw,1rem)/1.4 var(--digits);background:#0b213ed9;color:#fff0cc;border:1px solid #ffffff40;border-radius:9px;padding:5px 10px;white-space:nowrap}
+#night .tokyo-panel{background:#13283b;padding:12px}
+#night .tokyo-actions{grid-template-columns:1fr 1fr}
+#night .tokyo-actions button{border:1px solid #425f75;background:#203a50;color:#f2f7ff;border-radius:13px;min-height:44px;font-weight:650;gap:8px}
+#night .tokyo-actions .tokyo-primary{background:var(--ice);border-color:var(--ice);color:#092a34;box-shadow:none}
+#weather{display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px 14px;background:radial-gradient(ellipse at top left,#25455f,transparent 78%),linear-gradient(150deg,#162d45,#102133);min-width:0}
+.wx-head,.wx-place,.wx-main,.wx-foot{display:flex;align-items:center}
+.wx-head{gap:8px;justify-content:space-between}
+#weather .wx-day{font:700 clamp(.95rem,3.8vw,1.1rem)/1.3 var(--digits);margin:0;letter-spacing:0}
+.wx-place{position:relative;margin-left:auto}
+#night #weather select{appearance:none;cursor:pointer;color:#b7f7f0;background:#0e263b;border:1px solid #436179;border-radius:12px;font:600 .88rem var(--v8-sans);height:40px;padding:0 26px 0 10px;letter-spacing:0;max-width:100%}
+.wx-place svg{width:14px;position:absolute;right:8px;color:var(--ice);pointer-events:none}
+.wx-reload{height:40px;width:40px;display:grid;place-items:center;padding:0;border:0;color:#d4ebff;border-radius:50%;background:#e7ffff0d}
+.wx-reload svg{width:20px;height:20px}
+.wx-reload:disabled svg{animation:wx-load 1.4s linear infinite}
+@keyframes wx-load{to{transform:rotate(360deg)}}
+.wx-body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:15px;padding:15px 0 12px}
+.wx-main{gap:10px}
+.wx-icon{width:74px;height:66px;filter:drop-shadow(0 4px 12px #ffcc7038);flex:none}
+.wx-main strong{font:600 clamp(2.5rem,5vw,3.5rem)/1 var(--digits);letter-spacing:-.045em}
+.wx-main sup{font:600 .46em/1 var(--digits);vertical-align:top;position:relative;top:.23em}
+.wx-main>div{margin-left:auto;text-align:right;line-height:1.6}
+.wx-main span,.wx-unavailable span{display:block;color:#c2d5e7;font-size:.86rem}
+.wx-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.wx-stats div{color:#b2cade;font:500 clamp(.73rem,3.2vw,.84rem)/1.6 var(--digits)}
+.wx-stats div+div{border-left:1px solid #89bedd3d}
+.wx-stats b{display:block;color:var(--lit);font-size:1.03rem;font-variant-numeric:tabular-nums}
+.wx-tip{background:#0b1e2e99;padding:12px 14px;border-radius:13px;color:#d7e8f6;font-size:.9rem;line-height:1.7}
+.wx-tip b{display:block;color:var(--sun);margin-bottom:2px;letter-spacing:.06em;font-size:.84rem}
+.wx-unavailable{text-align:center;padding:18px 0;color:#e9f3ff}
+.wx-foot{justify-content:space-between;flex-wrap:wrap;gap:3px 8px;color:#9eb8cd;font:500 .7rem/1.5 var(--digits)}
+#night #weather .wx-foot a{color:inherit;text-decoration:underline;text-decoration-color:#6e889e}
+@media(max-width:880px){
+ .home-lead{grid-template-columns:1fr;gap:13px}
+ #night .tokyo-stage{flex:none;aspect-ratio:1.84;min-height:0}
+}
+@media(max-width:800px){
+ #night .page{padding:14px 0 28px}
+ #night .brand-text b{font-size:1.11rem}
+ .fuji-mark{width:43px;height:37px}
+ #night .page>.wrap>.section-title{margin:3px 0 14px;gap:10px}
+ #night .page>.wrap>.section-title .small{display:none!important}
+ #night .page>.wrap>.section-title>div:first-child{flex:1 0 auto}
+ #night .page>.wrap>.section-title .btn{font-size:.87rem}
+ #night .page>.wrap>.section-title .actions{gap:7px}
+ #night .page>.wrap>.section-title .actions .btn{padding-inline:8px;font-size:.84rem}
+ #night #page-budget .section-title .actions{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+ #night #page-budget .section-title .actions .btn{padding:4px 2px;font-size:clamp(.74rem,3.56vw,.92rem)}
+ #night .card{padding:16px}
+ #night .tokyo-panel{padding:10px}
+ #weather{padding:12px 15px}
+ .wx-body{gap:12px;padding:8px 0 10px}
+ .wx-icon{width:62px;height:58px}
+ .wx-tip{font-size:.85rem;line-height:1.62;padding:9px 12px}
+ .wx-tip b{display:inline;margin-right:8px}
+}
+@media(max-width:700px){
+ #night .tokyo-stage{aspect-ratio:1.30}
+ #night .tokyo-scene{object-position:83% 50%}
+ #night .tokyo-copy{top:7%;left:5%}
+ #night .tokyo-copy h1{font-size:13.5cqw}
+ #night .tokyo-copy .tokyo-date{font-size:clamp(10px,3.14cqw,15px);letter-spacing:.02em}
+ #tripStatus{top:calc(100% + 6px);font-size:.75rem;padding:3px 8px}
+ #night .tokyo-copy .winter-note{font-size:clamp(10px,2.85cqw,14px)}
+}
+@media(max-width:360px){
+ #night .brand-text b{font-size:1rem}
+ #weather{padding:11px}
+ .wx-head{gap:4px}
+ #night #weather select{font-size:.77rem;padding-left:7px;padding-right:21px}
+ #weather .wx-day{font-size:.84rem}
+ .wx-stats b{font-size:.9rem}
+ .wx-stats div{font-size:.695rem}
+ .wx-main strong{font-size:2.1rem}
+ .wx-main{gap:5px}
+ .wx-foot{font-size:.65rem}
+}
+
+/* Shared surfaces */
+#night :is(.tablewrap,thead,table,tr,tbody,td,th){background:transparent;border-color:var(--edge)}
+#night :is(th,thead),#night #page-budget :is(th,thead){background:#1d354a;color:var(--muted)}
+#night #page-budget tr:nth-child(even) td{background:#162a3d}
+#night tbody tr:hover td,#night #tripOverview tr:hover{background:#1a354a}
+#night #tripOverview td:first-child button,#night #tripOverview td:first-child button::after{color:var(--ice)}
+#night #tripOverview .tablewrap{border:0;border-radius:12px}
+#night #tripOverview .c4 p{border-color:var(--edge)}
+#night #tripOverview h2{font-size:1.26rem;margin:0 0 10px}
+#night .card.pass{padding:0;background:linear-gradient(115deg,#122538,#163244)}
+#night .pass :is(.pass-meta span,.apt span,.pass-label){color:var(--muted)}
+#night .pass .route-line svg{background:#153046;color:var(--ice)}
+#night .livecard{background:linear-gradient(120deg,#18465a,#163549)!important}
+#night .livecard .btn{background:var(--ice);color:var(--night);border:0}
+#night .more-list{background:none;border:0;padding:0;box-shadow:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#night .more-list .btn{min-height:68px;justify-content:space-between;text-align:left;border-radius:17px;background:linear-gradient(120deg,#193449,#13283b);border-color:#2a485e}
+#night .more-list .btn::after{content:'›';font:500 1.5rem var(--digits);color:var(--ice)}
+#night :is(.mode-badge,.zone-tag,.stamp,.badge-pre,.badge-today,.st-dot,.nx-kick,.tag,.pass-no,.mp-tag,.lg-i){
+ background:#1b3e4c;color:#a4edea;border-color:#34586b;box-shadow:none
+}
+#night :is(.tag.flex,.tag.yellow,.mp-tag,.badge-pre,.sc-warn){background:#393329;color:var(--sun);border-color:#604c32}
+#night :is(.tag.train,.st-dot.done,.mp-chosen){background:#153e3c;color:#92ecd4;border-color:#275e59}
+#night .tag.must{color:#ffbfac;background:#462e38;border-color:#714455}
+#night .itinerary-tools{gap:9px;margin-bottom:8px}
+#night #dayTabs{background:var(--night)}
+#night .tabs .chip{background:#14283b;color:#adc8db;border-color:#2a455b}
+#night .tabs .chip.active{color:#072c35;background:var(--ice);border-color:var(--ice)}
+#night .tabs .chip[aria-current=date]{box-shadow:inset 0 -3px var(--sun)}
+#night .tabs .chip.active[aria-current=date]{box-shadow:inset 0 -3px #16958e}
+#night .tabs .chip small{color:inherit}
+#night #itineraryView .c4.yellow{border:1px solid #33516a!important;background:radial-gradient(ellipse at right top,#20495a,transparent 76%),#112638}
+#night #itineraryView .c4.yellow>.small{background:#245261;color:#a4fff0;border:0;border-radius:7px}
+#night .day-depart{color:var(--sun)}
+#night #itineraryView .c8.blue{background:transparent;border:0;box-shadow:none;padding:0 0 0 6px}
+#night #itineraryView .timeline{padding-left:23px}
+#night #itineraryView .timeline::before{display:block;left:3px;top:22px;bottom:20px;border-color:#315069;background:none}
+#night #itineraryView .event{background:#112335;border:1px solid #263e54!important;margin-bottom:12px;border-radius:16px;padding:15px}
+#night .event:hover{background:#182e41!important}
+#night #itineraryView .event::before{left:-26px;top:20px;background:#0d1f30!important;border-color:var(--ice)!important;box-shadow:0 0 0 4px #091420}
+#night .event .event-head>div:first-child>b{color:var(--ice);font-size:1rem;letter-spacing:0}
+#night .event .event-title{color:#f4f8ff;font-weight:650}
+#night .event .event-subtitle,#night .event-visual figcaption{color:#acc4d6}
+#night .event .event-head>div:first-child{flex:1 1 138px}
+#night .event-visual img{border-radius:12px}
+#night .event-menu summary{width:39px;height:38px;color:#c8deee;background:#1a3248}
+#night .meal-picks{background:#182e41;border:1px solid #345169}
+#night .meal-picks>summary{color:#ffe0ae}
+#night .meal-picks :is(li,.mp-note,.mp-lead,.mp-tip){border-color:var(--edge);color:#c2d5e4}
+#night .meal-picks li.sel{background:#153e3c}
+#night .meal-picks .mp-btns :is(button,a){background:#203c53;border-color:#395975;color:#d6efff}
+#night .meal-picks .mp-btns .mp-pick{background:#83e1d7;color:#0c2630}
+#night #page-map .mapbar{background:#142d41!important}
+#night #map{border:1px solid #33516a;outline:none;background:#102336}
+#night .mapmsg{background:#172f43eb;color:var(--lit)}
+#night .leaflet-tile-pane{filter:invert(1) hue-rotate(175deg) brightness(.91) saturate(.8)}
+#night .leaflet-control a,#night .leaflet-control-attribution,#night .leaflet-popup-content-wrapper,#night .leaflet-popup-tip{color:#c9e3f5;background:#0e2031}
+#night .spot-pin{background:#0b2133;color:white;border:2px solid #a7d2e8}
+#night .spot-pin.sel{background:var(--sun);color:#112230;border-color:white}
+#night :is(.spot,.spot:hover){background:var(--surface);border-color:var(--edge);box-shadow:none}
+#night .spot.sel{background:#183f4b;border-color:#439d9c}
+#night .spot-main,#night .spot-main .nm b,#night .spotcard dd{color:var(--lit)}
+#night :is(.spot .nm small,.sc-jp,.lg-t small,.lg-d,.mapmsg small,.spotcard dt){color:var(--muted)}
+#night :is(.spot.sel .no,.sc-no,.nx-kick,.badge-today){background:var(--ice);color:#09212b;border:none}
+#night :is(.spotcard .sc-intro,.live-prev){background:#17354b!important;color:#c4dfef}
+#night .next-card{border:1px solid #2c5767!important;border-top:3px solid var(--ice)!important}
+#night .progress{background:#283e52}
+#night .progress span{background:linear-gradient(90deg,#5aa3ce,var(--ice))!important}
+#night .balance-card{background:linear-gradient(125deg,#193b58,#12293e);border:1px solid #365877;color:var(--lit)}
+#night .balance-card[data-cur=TWD]{background:linear-gradient(125deg,#174645,#113236);border-color:#2d615d}
+#night .balance-card small{color:#c7e4ef}
+#night #paidCount{background:#174045;color:#94eddf}
+#night :is(.payments p,#earlierNote,.payment-row small,.qa-label,.qa-last,.qa-chip small){color:#b6cee0}
+#night .qa-chip.on small{color:inherit}
+#night .payment-row.settled :is(b,small,button){color:#79d9c3}
+#night #quickAdd{padding:17px;background:var(--surface);border-color:var(--edge)}
+#night .qa-preview{color:var(--ice)}
+#night #page-japanese .phrase{background:#142a3e;border-color:var(--edge);border-left-color:var(--ice)}
+#night .phrase .jp{color:white}
+#night .phrase>div:first-child>.small{color:#ccdfec;background:#0e2032}
+#night .phrase>div:first-child>.small:first-child{color:var(--sun);background:#393326}
+#night #page-japanese .fav.on{color:var(--sun)}
+#night .checkrow.done .ctext{color:var(--muted)}
+#night #page-info :is(#hotelCards,#transportCards) .card{border-top:2px solid #3f8c97!important}
+#night .sos .kpi{color:var(--rose)!important;border-color:#864d53}
+#night .sos-row{border-color:var(--edge)}
+#night .sos .kpi{background:#3b2933}
+#night .page .card.more-list{padding:0;border:0;background:transparent;box-shadow:none}
+#night .page .section-title h2::after{display:none}
+#night #tripOverview .notice{background:linear-gradient(120deg,#192d41,#162537)}
+#night .page .btn,#night .page>.wrap>.section-title .btn,#night .page .btn:hover{
+ color:#e3f2ff;background:#1d3449;border:1px solid #395369;border-radius:13px;box-shadow:none
+}
+#night .page .btn:is(.primary,.nav-go,.on),#night .page .tabs .chip.active,#night .page>.wrap>.section-title .btn.primary{
+ color:#072c35;background:var(--ice);border-color:transparent;box-shadow:none
+}
+#night .page .btn.danger{background:#402e38;border-color:#67404c;color:var(--rose)}
+#night .page .btn.sm{border-radius:10px}
+#night .page :is(.tag,.tag.car){background:#1c3c50;color:#c4eaff;border-color:#35576c}
+#night .page .tag.flex{background:#383428;color:var(--sun);border-color:#624e34}
+#night .page .tag.train{background:#143c3d;color:#84e3cf}
+#night .page .tag.must{background:#462e38;color:#ffbfac;border-color:#714455}
+#night #page-live .pr-pct{color:var(--ice)}
+#night #page-budget .qa-chip.on small{color:inherit}
+#night .page input[type=checkbox]:not(:checked){background-color:#0c1b2a}
+#night .page .btn::before{box-shadow:none}
+#night .event-head .pin{background:#1b374c;border:1px solid #34596d;color:#99e6fa;min-height:36px;border-radius:11px}
+#night .page>.wrap>.section-title .btn:not(.primary){background:#1d3449;color:#d9edff;border-color:#36576f}
+#night .page .btn:hover{border-color:#5597a9}
+#night .page .btn.on{background:var(--ice);color:#06242c}
+#night .page .btn.danger:hover{color:#ffc3b0}
+@media(max-width:800px){
+ #night #tripOverview tbody tr{padding:12px 0;border-color:var(--edge)}
+ #night #tripOverview tbody tr:first-child{padding-top:0}
+ #night #tripOverview td:first-child button{min-height:34px;padding:0}
+ #night #tripOverview td:nth-child(3),#night #tripOverview td:nth-child(4){color:var(--muted)}
+ #night .more-list{grid-template-columns:1fr}
+ #night .more-list .btn{min-height:56px}
+ #night #itineraryView .event{padding:12px}
+ #night #itineraryView .c8.blue{padding-left:4px}
+ #night #quickAdd{padding:14px}
+}
+
+#lakePlan{
+ margin:0 0 16px; padding:17px 18px 10px; border:1px solid #355568;border-radius:18px;
+ background:linear-gradient(125deg,#172f44,#102334);scroll-margin-top:80px
+}
+.lake-top,.lake-links,.lake-jump{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#lakePlan .lake-top h3{font-size:1.13rem;line-height:1.35;margin:0}
+.lake-top span{color:var(--sun);font:600 .86rem var(--digits)}
+#night #lakePlan p{margin:5px 0 11px;font-size:.86rem;line-height:1.65;color:#b6cddd}
+.lake-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.park-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+#night .park-early{display:flex;align-items:center;gap:9px;color:#d0e6f5;font-size:.85rem;line-height:1.6;min-height:44px;margin-top:7px;cursor:pointer}
+#night .park-early input{margin:0;width:19px;height:19px;flex:none;accent-color:var(--ice)}
+.park-early+.lake-summary{margin-top:4px}
+#lakePlan .lake-summary+.lake-place{margin-top:12px}
+.route-tip{margin-top:15px;border-top:1px solid #354c63;padding-top:12px;font-size:.88rem;color:#c4d8e9;line-height:1.7}
+.route-tip b{display:block;color:#ffdcab;font-size:.95rem}
+.route-tip a{display:inline-block}
+.lake-choices button:is([data-lake=gem],[data-lake=indoor])[aria-pressed=false]{background:#342e28;border-color:#68523d;color:#ffdaa6}
+.lake-choices button:is([data-lake=gem],[data-lake=indoor])[aria-pressed=false] small{color:#f5d6b1}
+.lake-choices button{
+ text-align:left;position:relative;padding:10px 12px;background:#0f2133;border:1px solid #35526b;border-radius:13px;
+ font:500 .95rem/1.5 var(--v8-sans);color:#eef7ff;cursor:pointer;transition:background-color .2s,border-color .2s
+}
+.lake-choices button small{display:block;font-size:.8rem;color:#adcadf}
+.lake-choices button[aria-pressed=true]{border-color:var(--ice);background:#153e47;color:#a3fff3}
+.lake-choices button[aria-pressed=true] small{color:#b5e9e8}
+.lake-choices button[aria-pressed=true]::after{content:"✓";position:absolute;right:10px;top:10px;color:var(--ice);font:700 1rem var(--digits)}
+.lake-summary{color:#ffddad;font-size:.92rem;margin-top:12px;line-height:1.65;font-variant-numeric:tabular-nums}
+.lake-links{justify-content:flex-start;flex-wrap:wrap;gap:0 clamp(10px,3vw,25px)}
+#night .lake-links a{display:inline-flex;align-items:center;min-height:42px;gap:3px;text-decoration:none;font-size:.86rem;font-weight:600}
+.lake-place{border-top:1px solid #355064;padding-top:10px;font-size:.93rem}
+.lake-place>span{display:block;color:var(--muted);font-size:.84rem;overflow-wrap:anywhere}
+#night #lakePlan summary{font-size:.85rem;font-weight:500;color:#c3d8eb;padding:9px 0;cursor:pointer}
+#lakePlan details{border-top:1px solid #355064}
+.lake-jump{border-radius:13px;border:1px solid #386373;min-height:44px;background:#143946;color:#9ef2e6;width:100%;padding:6px 12px;font-size:.9rem;font-weight:650;cursor:pointer;margin:9px 0}
+.lake-jump span{font:500 1.3rem var(--digits)}
+#weather .lake-jump{margin-top:0;margin-bottom:10px}
+#weather .lake-jump[hidden]{display:none}
+#night #itineraryView .lake-stop{border-color:#325f6d!important}
+#night .lake-caption{display:inline-block;font:600 .75rem var(--digits);background:#234953;color:var(--ice);margin:3px 0 4px 9px;padding:3px 8px;border-radius:6px}
+@media(max-width:740px){
+ #lakePlan{padding:14px 13px 5px}
+ .lake-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .lake-choices button{padding:8px 10px;font-size:.91rem}
+ .lake-choices button small{font-size:clamp(.7rem,3.2vw,.81rem);letter-spacing:0}
+ .lake-summary{font-size:.88rem}
+ #night .lake-links a{font-size:clamp(.76rem,3.45vw,.86rem)}
+}
+@media(max-width:350px){.lake-choices button{padding:8px}.lake-choices button[aria-pressed=true]::after{right:6px}}
+
+</style></head><body id="night">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <symbol id="ic-home" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4v-5H9v5H5a1 1 0 0 1-1-1z"/></symbol>
 <symbol id="ic-trip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="2.5"/><path d="M9 4v16M12.5 9h3.5M12.5 13h3.5"/></symbol>
@@ -1493,21 +1811,37 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
 </defs></svg>
 
 <header class="top"><div class="wrap topin">
-<div class="brand"><span class="logo-hanko" aria-hidden="true">旅</span><span class="brand-text"><b>Tokyo Family Trip</b><i>2027 ・ 東京家族旅行</i></span></div>
+<div class="brand"><svg class="fuji-mark" aria-hidden="true" viewBox="0 0 100 80">
+  <defs>
+    <linearGradient id="sunset" x1="0" x2=".25" y2="1"><stop stop-color="#ffe59e"/><stop offset="1" stop-color="#ff8158"/></linearGradient>
+    <linearGradient id="ridge" x1=".25" x2=".75" y2="1"><stop stop-color="#c2ffff"/><stop offset="1" stop-color="#46c7d1"/></linearGradient>
+    <linearGradient id="shade" x1=".6" x2=".2" y2="1"><stop stop-color="#61abe4"/><stop offset="1" stop-color="#253e85"/></linearGradient>
+  </defs>
+  <circle cx="71" cy="22" r="19" fill="url(#sunset)"/>
+  <path fill="#477cb2" d="M1 62 23 29 57 64 41 73Z"/><path fill="#9de7ee" d="M1 62 23 29 20 57Z"/>
+  <path fill="#eefbff" d="M13 44 23 29 35 42 25 39 21 44 19 40Z"/>
+  <path fill="url(#ridge)" d="M8 64 43 15 55 15 97 62 46 77Z"/>
+  <path fill="#3397bf" d="M8 64 50 17 32 64Z"/>
+  <path fill="#62d3de" d="M32 64 48 20 46 77 8 64Z"/>
+  <path fill="url(#shade)" d="m49 16 6-1 42 47-51 15Z"/>
+  <path fill="#477bae" d="M55 15 70 62 97 62Z"/><path fill="#285587" d="m46 77 24-15h27Z"/>
+  <path fill="#fff" d="M24 42 43 15 55 15 76 39 59 32 55 42 48 32 37 46 39 34Z"/>
+  <path fill="#b2daf6" d="m48 32 2-17h5l21 24-17-7-4 10Z"/><path fill="#e1f5fc" d="M37 46 48 32 50 15 39 34Z"/>
+</svg><span class="brand-text"><b>Tokyo Family Trip</b><i>2027 ・ 東京家族旅行</i></span></div>
 <nav class="nav" id="desktopNav"><button data-page="home"><b>首頁</b></button><button data-page="itinerary"><b>行程</b></button><button data-page="map"><b>地圖</b></button><button id="nav-budget" data-page="budget"><b>記帳</b></button><button data-page="more"><b>更多</b></button></nav>
-<button class="btn header-settings" data-page="more">設定</button></div></header>
+<button class="btn header-settings" data-page="more" title="設定" aria-label="設定"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h6m4 0h6M4 12h10m4 0h2M4 18h2m4 0h10"/><circle cx="12" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></button></div></header>
 
 <main>
 <!-- ================= HOME ================= -->
 <section class="page active" id="page-home"><div class="wrap">
-<section id="tokyoTheme" class="tokyo-theme" aria-labelledby="tokyoTitle">
+<div class="home-lead"><section id="tokyoTheme" class="tokyo-theme" aria-labelledby="tokyoTitle">
   <div class="tokyo-stage">
     <img class="tokyo-scene" alt="雪中的富士山、五重塔與戴紅帽的雪人" fetchpriority="high">
     <button type="button" class="snow-switch" aria-label="飄雪動畫" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path id="snow-arm" d="M12 2v20M9 4l3 3 3-3M9 20l3-3 3 3"/><use href="#snow-arm" transform="rotate(60 12 12)"/><use href="#snow-arm" transform="rotate(-60 12 12)"/><path class="off-mark" d="M2 2l20 20"/></svg>
     </button>
     <div class="flurry" aria-hidden="true"></div>
-    <div class="tokyo-copy"><p class="winter-note">東京・富士山・淺草</p><h1 id="tokyoTitle" lang="en">Tokyo</h1><p class="tokyo-date">2026.12.31 — 2027.01.04</p></div>
+    <div class="tokyo-copy"><p class="winter-note">東京・富士山・淺草</p><h1 id="tokyoTitle" lang="en">Tokyo</h1><p class="tokyo-date">2026.12.31 — 2027.01.04</p><span id="tripStatus"></span></div>
 
 
 
@@ -1520,8 +1854,17 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
 
   </div>
 </section>
+<section id="weather" aria-label="今日天氣及建議">
+ <div class="wx-head">
+  <h2 class="wx-day">今日天氣</h2>
+  <div class="wx-place"><select aria-label="選擇天氣地點"></select><svg aria-hidden="true" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></div>
+  <button class="wx-reload" type="button" aria-label="重新整理天氣" title="重新整理天氣"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-.6 6M20 4v6h-6"/></svg></button>
+ </div>
+ <div class="wx-body" role="status" aria-live="polite"></div>
+ <div class="wx-foot"><span class="wx-time"></span><span>資料整理自 <a target="_blank" rel="noopener" href="https://open-meteo.com/">Open-Meteo</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div>
+</section></div>
 <div class="grid">
-  <div class="card c12 yellow count countdown-card"><div class="small">出發倒數</div><div class="kpi" id="countdown">—</div><div id="countText">計算中</div><svg class="count-art journal-icon" viewBox="0 0 36 36" aria-hidden="true"><use href="#journal-stamp"/></svg></div>
+
 
   <div class="card c12 livecard"><div><span class="small">TRAVEL MODE</span><h3>今日旅行模式</h3><p id="liveTeaser">依當地日期顯示今日景點，下一站導航、已抵達打卡與集合資訊都在這裡。</p><a class="btn" id="homeNextNav" hidden>導航到下一站</a></div><button class="btn primary big" id="homeLiveBtn">開啟今日旅行模式</button></div>
 
@@ -1547,9 +1890,9 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
 
 <!-- ================= ITINERARY ================= -->
 <section class="page" id="page-itinerary"><div class="wrap">
-<div class="section-title"><div><span class="small">5 DAYS ITINERARY</span><h2>每日行程</h2></div>
+<div class="section-title"><div><span class="small">ITINERARY</span><h2>每日行程</h2></div>
 <div class="journal-emblem" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#journal-mountain"/></svg><span lang="ja">富士の旅</span></div></div>
-<div class="itinerary-tools"><button class="btn primary" type="button" id="itineraryLive">今日旅行模式</button><button class="btn primary admin-only" id="addEventBtn">＋ 新增行程</button></div>
+<div class="itinerary-tools"><button class="btn primary" type="button" id="itineraryLive">今日旅行模式</button><button class="btn admin-only" id="addEventBtn">＋ 新增行程</button></div>
 <div class="tabs" id="dayTabs"></div><div id="itineraryView"></div></div></section>
 
 <!-- ================= MAP ================= -->
@@ -1575,7 +1918,7 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
 
 <!-- ================= BUDGET ================= -->
 <section class="page" id="page-budget"><div class="wrap">
-<div class="section-title"><div><span class="small">TRAVEL WALLET</span><h2>旅遊記帳</h2></div><div class="actions"><button class="btn primary" id="addExpenseBtn">＋ 詳細新增</button><button class="btn" id="poolBtn">設定公帳</button><button class="btn" id="membersBtn">匯率計算機</button></div>
+<div class="section-title"><div><span class="small">WALLET</span><h2>旅遊記帳</h2></div><div class="actions"><button class="btn primary" id="addExpenseBtn">＋ 詳細新增</button><button class="btn" id="poolBtn">設定公帳</button><button class="btn" id="membersBtn">匯率計算機</button></div>
 <div class="journal-emblem" aria-hidden="true"><svg viewBox="0 0 36 36"><use href="#journal-luggage"/></svg><span lang="ja">旅の帳簿</span></div></div>
 <section id="poolBox" aria-label="雙幣公帳">
   <div class="balances" aria-live="polite"></div><p id="earlierNote"></p>
@@ -1661,6 +2004,165 @@ function tripDayButtons(days,selected,today,escapeText){
     return `<button type="button" class="chip ${i===selected?'active':''}" data-i="${i}" aria-pressed="${i===selected}" ${isToday?'aria-current="date"':''} aria-label="Day ${i+1} ${escapeText(d.label)}${isToday?' 今日':''}">DAY ${i+1}<small>${escapeText(date)}<em>${escapeText(weekday||'')}</em></small></button>`;
   }).join('');
 }
+/* Reversible lake itineraries. Keep saved events and expenses intact. */
+const lake=(()=>{
+  const date='2027-01-02';
+  const gem={name:'山梨寶石博物館',jp:'山梨宝石博物館',address:'山梨県南都留郡富士河口湖町船津6713',lat:35.5059,lng:138.7634,prec:'approx',intro:'1/2 正常開館，冬季 09:30 開門。看巨型水晶、原石與珠寶，館內有咖啡區。8 人起成人每人 ¥500、中小學生 ¥250。',site:'https://www.gemmuseum.jp/visit/'};
+  const holiday='https://www.gemmuseum.jp/news/年末年始の営業について（2026-27）/';
+  const funari='https://www.funari.jp/info/2026/11/2879.html';
+  const warm=m=>m==='indoor'||m==='gem';
+  const stop=m=>m==='gem'?gem:m==='boat'?cookie:m==='normal'?null:whc;
+  const whc={name:'山梨縣立富士山世界遺產中心',jp:'山梨県立富士山世界遺産センター',address:'山梨県南都留郡富士河口湖町船津6663-1',lat:35.4858452,lng:138.7708547,prec:'approx',intro:'先逛南館的富士山文化展，時間充裕再看北館自然展示。冬季通常 09:00–16:30，兩館免費，年初臨時異動以館方公告為準。',site:'https://www.fujisan-whc.jp/guide/information.html'};
+  const cookie={name:'FUJIYAMA COOKIE 本店',jp:'FUJIYAMA COOKIE 本店',address:'山梨県南都留郡富士河口湖町浅川1165-1',lat:35.50431,lng:138.77174,prec:'approx',intro:'纜車山麓站附近的富士山造型餅乾店。通常 10:00 開店，遇休店、排隊或路滑直接上車前往午餐。',site:'https://www.fujiyamacookie.jp/shop/'};
+  const boatUrl='https://www.fujigokokisen.jp/contents/sp/appare/price.php',ropeUrl='https://www.mtfujiropeway.jp/';
+  const options={
+    normal:['原行程','纜車＋遊船','10:30 回到山麓，10:45 全員到碼頭，目標搭 11:00 天晴號。'],
+    rope:['纜車停駛','遺產中心＋遊船','09:15 逛遺產中心，10:05 上車，10:45 前到碼頭搭 11:00 的船。若已到山麓才得知停駛，直接留在附近休息，別折返。'],
+    boat:['遊船停駛','纜車＋餅乾店','照常搭纜車。10:30 下山後可到山麓旁的餅乾店選購伴手禮，10:55 上車去午餐。'],
+    both:['兩項都停','遺產中心＋午餐','09:15 先看南館的富士山文化展，再逛北館自然展。10:50 集合上車，不繞去碼頭。'],
+    gem:['避寒・寶石館','巨型水晶＋熱午餐','09:30 入館看 1.8 公尺高的水晶，再到館內咖啡區休息。10:50 上車去吃熱湯麵，午餐後直返上野。'],
+    indoor:['避寒・遺產館','免費光影展＋午餐','09:15 到富士山世界遺產中心，在南館看「冨嶽三六〇」大型富士山模型的四季光影。不必到湖畔或神社，午餐後直返上野。']
+  };
+  let read=()=>({days:[]});
+  const mode=()=>Object.hasOwn(options,read().lakeMode)?read().lakeMode:'normal';
+  const entry=(id,time,title,tag='')=>({id:'kw-'+id,time,title,tag,temporary:true});
+  function project(d){
+    if(d?.date===parkDate)return parkDay(d);
+    const m=mode();
+    if(d?.date!==date||m==='normal')return d;
+    const useCenter=m!=='boat',keepBoat=m==='rope',inside=warm(m);
+    const from=keepBoat?'10:05':'10:50';
+    const events=d.events.flatMap(e=>{
+      if(inside){
+        if(m==='gem'&&/^(山中湖飯店 → 河口湖纜車|前往河口湖纜車)/.test(e.title))
+          return entry('gem-car','08:30–09:30','山中湖飯店 → 山梨寶石博物館｜預留包車和停車時間，早到先在車內等候，開館後再下車。');
+        if(m==='gem'&&/^河口湖富士山全景纜車/.test(e.title))
+          return entry('gem','09:30–10:50','山梨寶石博物館｜原石、珠寶與巨型水晶。館內有咖啡區，座位以現場為準。8 人以上成人每人 ¥500、中小學生 ¥250。');
+        if(m==='indoor'&&/^河口湖富士山全景纜車/.test(e.title))
+          return entry('heritage','09:15–10:50',whc.name+'｜南館免費看富士山光影模型，留在室內慢慢逛。10:50 請司機到可上車處接人。');
+        if(/^(纜車山麓站 → 天晴遊覽船碼頭|纜車 → 遊覽船碼頭)/.test(e.title))
+          return entry('warm-lunch','10:50–11:25','集合上車 → 午餐地點｜由一人先確認座位，其餘人在車內或室內等。若需在戶外排隊，換一家。');
+        if(/^午餐｜/.test(e.title)&&e.title.includes('候補船'))
+          return entry('lunch',e.time,'午餐｜推薦步成河口湖店的熱湯餺飥麵。先確認 9 人候位時間，詢問能否分桌。');
+        if(/^(午餐地點 → 河口淺間神社|前往河口淺間神社|河口淺間神社｜)/.test(e.title))return [];
+        if(/^河口湖 → 東京上野/.test(e.title))
+          return entry('early-return','12:25–16:35','河口湖 → 東京上野｜午餐後提早返程，預留約 4 小時車程和休息時間。抵達時間視年節路況調整。');
+        if(/^抵達上野、飯店 Check-in/.test(e.title))
+          return entry('arrive','16:35–18:30','抵達上野、飯店 Check-in｜先卸行李、在室內休息，保留塞車緩衝。');
+      }
+      if(useCenter&&/^(山中湖飯店 → 河口湖纜車|前往河口湖纜車)/.test(e.title))
+        return entry('drive','08:30–09:15','山中湖飯店 → 富士山世界遺產中心｜包車直達山梨縣船津，預留 45 分鐘含停車與下車。');
+      if(useCenter&&/^河口湖富士山全景纜車/.test(e.title))
+        return entry('heritage','09:15–'+from,whc.name+'｜'+(keepBoat?'免費參觀南館，10:05 前集合上車。若路況不佳，縮短參觀，優先保留船班。':'免費參觀南館文化展、北館自然展，預留洗手間及 9 人集合時間。'),'flex');
+      if(/^(纜車山麓站 → 天晴遊覽船碼頭|纜車 → 遊覽船碼頭)/.test(e.title)){
+        if(keepBoat)return entry('pier','10:05–10:45','遺產中心 → 天晴號碼頭｜包車前往船津濱，含下車、取票與集合。上車前再查一次船班。');
+        if(m==='both')return entry('to-lunch','10:50–11:25','遺產中心 → 午餐地點｜先確認餐廳能接待 9 人，提早抵達可先候位。');
+        return entry('cookie','10:30–10:55',cookie.name+'｜步行到山麓站附近買伴手禮。若店休、人多或風雪大，直接回車上。','flex');
+      }
+      if(/^天晴河口湖遊覽船/.test(e.title)&&!keepBoat)
+        return m==='boat'?entry('pickup','10:55–11:25','山麓站附近集合 → 午餐地點｜請司機確認上車點，不必到碼頭。'):[];
+      if(/^午餐｜/.test(e.title)&&!keepBoat&&e.title.includes('候補船'))
+        return {...e,title:e.title.split('。若搭候補船')[0]+'。若遇久候，改外帶或跳過神社。',temporary:true};
+      return e;
+    });
+    return {...d,events,theme:options[m][1]+(inside?' → 直返上野':' → 河口淺間神社（彈性）→ 上野')};
+  }
+  function view(){
+    const data=read();
+    return {...data,days:data.days.map(project)};
+  }
+  function link(url,label){
+    return `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}<span aria-hidden="true"> ↗</span></a>`;
+  }
+  function panel(d){
+    if(d.date===parkDate)return parkPanel();
+    if(d.date!==date)return '';
+    const selected=mode(),place=stop(selected);
+    const dest=place?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(place.jp+' '+place.address)+'&travelmode='+(selected==='boat'?'walking':'driving'):'';
+    return `<section id="lakePlan" aria-labelledby="lakeTitle">
+      <div class="lake-top"><h3 id="lakeTitle">河口湖停駛與避寒備案</h3><span>1/2</span></div>
+      <p>08:30 出發前查公告。怕冷可直接選避寒行程。</p>
+      <div class="lake-choices" role="group" aria-label="河口湖上午行程">${Object.entries(options).map(([k,[name,short]])=>`<button type="button" aria-pressed="${k===selected}" data-lake="${k}"><b>${name}</b><small>${short}</small></button>`).join('')}</div>
+      <div class="lake-summary">${options[selected][2]}</div>
+      ${warm(selected)?`<p>${selected==='gem'?'1/2 正常開館。8 人起成人 ¥500、中小學生 ¥250。若 9 人皆為成人，合計 ¥4,500。':'南館免費，冬季通常 09:00 開門。'} 提早到先在車內等。</p>
+      <div class="lake-links">${selected==='gem'?link(holiday,'元旦連假公告'):link('https://www.fujisan-whc.jp/guide/south.html','南館展覽')}${link(funari,'步成年初營業')}</div>`:
+      `<div class="lake-links">${link(ropeUrl,'纜車公告')}${link('https://www.fujigokokisen.jp/','遊船公告')}${link(boatUrl,'冬季船班')}</div>`}
+      ${place?`<div class="lake-place"><b>${place.name}</b><span>${place.address}</span><div class="lake-links">${link(dest,'開啟導航')}${link(place.site,'營業資訊')}</div></div>`:''}
+      ${warm(selected)?`<details><summary>熱午餐與接送安排</summary><p>步成河口湖店 1/2 恢復正常營業，通常 11:00 開門。到店前先致電 <a href="tel:+81555256180">0555-25-6180</a> 問 9 人候位時間。若需在外等，換店或改外帶。</p><p>請司機在可停靠處接送，等車時留在室內。12:25 午餐後直接回上野，包車原訂 18:30 結束。切換不會取消票券或變更公帳，已買套票請先查訂單條款。</p></details>`:`
+      <details><summary>臨時停駛、套票與回程提醒</summary>
+      <p>纜車可能因積雪或結冰延後開放。若已在山上，請依站方安排下山。若在山麓等不到恢復，可原地休息，10:45 到碼頭。遊船若臨時取消，請司機改接往午餐。</p>
+      <p>天晴號冬季表列 11:00、11:30，航程約 20 分鐘。11:30 只適用仍有開航且來得及回程時。遊船電話 <a href="tel:+81555720029">0555-72-0029</a>。</p>
+      <p>遺產中心冬季通常 09:00 開館，南北館免費。若臨時休館，留在可避風的室內休息，視船班直往碼頭或提早午餐。餅乾店通常 10:00 開門，年初營業以現場為準。</p>
+      <p>KKday 套票若已購買，先向現場確認能否分開使用，保留停駛公告和票券，依訂單條款洽客服。切換行程不會更動公帳。</p>
+      <p>各段時間含集合緩衝，依路況調整。11:25 午餐，最晚 13:20 回東京，18:30 包車結束。若司機預估會晚到，略過神社，午餐後直接回上野。</p>
+      </details>`}
+    </section>`;
+  }
+  function jump(d){
+    if(d.date===parkDate)return '<button type="button" class="lake-jump" data-park-jump>大石公園備案 · '+(isMusic()?'音樂與森林美術館':'大石公園')+' <span>›</span></button>';
+    return d.date===date?`<button type="button" class="lake-jump" data-lake-jump>河口湖備案 · ${options[mode()][0]} <span>›</span></button>`:'';
+  }
+  const parkDate='2027-01-01',musicOpen='https://kawaguchikomusicforest.jp/news/20261224-20270104/';
+  const oshinoOpen='https://oshino-navi.com/archives/news/忍野八海周辺店舗　年末年始営業案内';
+  const music={name:'河口湖音樂與森林美術館',jp:'河口湖 音楽と森の美術館',address:'山梨県南都留郡富士河口湖町河口3077-20',lat:35.52238,lng:138.76869,prec:'approx',intro:'元旦 10:00–17:30 開館。優先看音樂盒、自動演奏樂器，展館之間需短暫走過戶外。15:00 集合，最晚 15:10 發車回山中湖。',site:'https://kawaguchikomusicforest.jp/price/'};
+  const isMusic=()=>read().parkMode==='music';
+  const early=()=>isMusic()&&read().parkEarly===true;
+  function parkDay(d){
+    if(!isMusic())return d;
+    const long=early(),start=long?'13:40':'14:10';
+    const events=d.events.flatMap(e=>{
+      if(long){
+        if(/^忍野八海｜/.test(e.title))return entry('oshino','11:30–12:10','忍野八海｜只走主要湧泉，略過民俗資料館。若抵達較晚，先確認午餐座位。','must');
+        if(/^榛(之|の)木林/.test(e.title))return [];
+        if(/^午餐｜忍野八海/.test(e.title))return entry('early','12:10–13:00','午餐｜忍野八海周邊，先確認 9 人座位及上菜時間。');
+      }
+      if(/^忍野八海 → (河口湖)?大石公園/.test(e.title))return entry('north',(long?'13:00':'13:35')+'–'+start,'忍野八海 → 音樂與森林美術館｜包車前往河口湖北岸。下車前約好集合地點。');
+      if(/^河口湖大石公園/.test(e.title))return [
+        entry('music',start+'–15:00',music.name+'｜先看音樂盒、自動演奏樂器。依現場場次選一個展館，不必為了等表演延後離開。'),
+        entry('regroup','15:00–15:10','館內集合、上車｜點齊 9 人，車到再出門。')
+      ];
+      if(/^大石公園 → 富士松園/.test(e.title))return entry('return','15:10–16:00','美術館 → 富士松園酒店｜預留 50 分鐘回山中湖。若路況不佳，提早離館。');
+      if(/^抵達飯店、Check-in/.test(e.title))return entry('checkin','16:00–16:30','抵達飯店、Check-in 緩衝｜確認行李，16:30 包車結束。');
+      return e;
+    });
+    return {...d,events,theme:'成田 → 忍野八海 → 音樂與森林美術館 → 山中湖',notes:'若預計 14:15 後才能入館，建議省下門票，直接回山中湖飯店休息。請司機確認回程路況，必要時提早離館。'};
+  }
+  function parkPanel(){
+    const active=isMusic(),long=early();
+    const dest='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(music.jp+' '+music.address)+'&travelmode=driving';
+    return `<section id="lakePlan" aria-labelledby="lakeTitle">
+      <div class="lake-top"><h3 id="lakeTitle">大石公園備案</h3><span>1/1</span></div>
+      <p>兩站都在河口湖北岸，擇一就好。風大怕冷時，改看音樂盒與自動演奏樂器。</p>
+      <div class="lake-choices park-choices" role="group" aria-label="元旦下午景點">
+        <button type="button" data-park="oishi" aria-pressed="${!active}"><b>大石公園</b><small>湖畔拍照 · 40 分</small></button>
+        <button type="button" data-park="music" aria-pressed="${active}"><b>音樂與森林</b><small>美術館 · ${long?80:50} 分</small></button>
+      </div>
+      ${active?`<label class="park-early"><input type="checkbox" data-early ${long?'checked':''}>略過民俗資料館，提早午餐，多逛 30 分鐘</label>
+      <div class="lake-summary">${long?'12:10':'12:45'} 午餐 → ${long?'13:40':'14:10'} 入館 → 15:00 集合<br>最晚 15:10 發車，預計 16:00 抵達富士松園。</div>`:
+      `<div class="lake-summary">14:10 到公園，14:50 回山中湖。風大時可縮短拍照時間，或在午餐前切換美術館。</div>`}
+      <div class="lake-place"><b>${music.name}</b><span>${music.jp}</span>
+      <p>元旦 10:00–17:30 開館。展館之間有戶外步道，建議集中參觀一館。成人 ¥2,300，若 9 位都是成人共 ¥20,700。切換行程不會扣款。</p>
+      <div class="lake-links">${link(musicOpen,'開館公告')}${link(music.site,'票價')}${link(dest,'美術館導航')}</div></div>
+      <details><summary>忍野八海午餐與元旦營業資訊</summary>
+      <p>はんのき食堂與民俗資料館預計元旦營業，建議先打 <a href="tel:+81555842587">0555-84-2587</a> 詢問 9 人候位時間。びわ、天祥庵和小作元旦休息。</p>
+      <div class="lake-links">${link(oshinoOpen,'忍野村公告')}${link('https://hannoki.com/restaurant.html','食堂菜單')}${link('https://www.kosaku.co.jp/archives/15','小作')}${link('https://xn--rssy2ku9z.com/','天祥庵')}</div></details>
+    </section>`;
+  }
+  function check(d){
+    const tips={
+      '2026-12-31':['機場轉車別趕','若 19:45 才出關，距 19:52 只剩 7 分鐘。9 人帶行李建議抓 20:13 或下一班，先確認有停京成成田。','https://keisei.ekitan.com/search/timetable/station/254-41/d1','京成班表'],
+      [parkDate]:['元旦包車到 16:30','出發前確認成田站附近的上車點。從忍野繞到河口湖北岸再回山中湖，'+(isMusic()?'若 14:15 後才能入館，建議直接回飯店。':'午餐若拖到 14:00，先問司機路況，再決定是否去公園。'),'https://www.naritasan.or.jp/lp_special/access/','成田山交通管制'],
+      [date]:['回東京提防塞車','中央道往東京方向，小佛隧道附近 14:00 預估可能回堵 30 公里。'+(warm(mode())?'12:25 午餐後直返上野，途中安排休息。':(['rope','normal'].includes(mode())?'11:25 先集合移動，午餐時間含車程。':'')+'路況吃緊就略過神社，午餐後直接返東京。'),'https://www.c-nexco.co.jp/corporate/pressroom/news_release/6725.html','高速公路預測'],
+      '2027-01-03':['淺草初詣依現場動線','若遇人流管制，改從雷門經仲見世進淺草寺，跟著指示離場。搭銀座線回上野，18:15 結束購物，準時赴 18:45 房家訂位。','https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/asakusa/about_ps/hatsumode_kisei.html','淺草交通管制'],
+      '2027-01-04':['機場時間充裕','天冷可省略散步，09:15 帶行李到大廳，09:30 出發。若 11:00 到成田 T2，距起飛還有 3 小時 35 分，先辦托運再安排午餐。','https://www.narita-airport.jp/en/flight/airline-search/cal/','華航報到位置']
+    };
+    const row=tips[d.date];
+    return row?`<aside class="route-tip"><b>${row[0]}</b>${row[1]} ${link(row[2],row[3])}</aside>`:'';
+  }
+
+  return {parkDate,music,check,isMusic,early,musicOpen,oshinoOpen,date,whc,cookie,gem,options,mode,project,view,panel,jump,warm,stop,holiday,funari,bind:getData=>{read=getData}};
+})();
+
 </script>
 <script id="trip-ext">
 /* ============================================================
@@ -1671,7 +2173,7 @@ function tripDayButtons(days,selected,today,escapeText){
        tokyoFamilyTrip2027.progress.v1  今日旅行模式打卡狀態（與行程資料分開）
    ============================================================ */
 (()=>{'use strict';
-const KEY_MAIN='tokyoFamilyTrip2027.v1',KEY_MAP='tokyoFamilyTrip2027.map.v1',KEY_PROG='tokyoFamilyTrip2027.progress.v1';
+const KEY_MAP='tokyoFamilyTrip2027.map.v1',KEY_PROG='tokyoFamilyTrip2027.progress.v1';
 const LEAFLET_CSS='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
 const LEAFLET_JS='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
 const TILE_URL='https://tile.openstreetmap.org/{z}/{x}/{y}.png';
@@ -1682,17 +2184,18 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch{return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
 
-/* ---------- 單一資料來源：讀取行程資料（唯讀） ---------- */
-let _raw=null,_trip=null;
-function trip(){
-  if(window.__PUBLIC_DATA__)return window.__PUBLIC_DATA__;
-  let raw=null;try{raw=localStorage.getItem(KEY_MAIN)}catch{}
-  if(raw!==_raw){_raw=raw;try{const o=JSON.parse(raw);_trip=o&&o.data?o.data:(o&&o.days?o:null)}catch{_trip=null}}
-  return _trip||{days:[],hotels:[],transports:[]};
-}
+/* The itinerary, live navigation, and map use the same projected day. */
+const trip=lake.view;
+
+
+
+
+
+
 
 /* ---------- 景點資料庫（公開資訊；座標 verified＝取自公開地圖連結，approx＝約略位置） ---------- */
 const PLACES={
+ music:lake.music,heritage:lake.whc,cookie:lake.cookie,gem:lake.gem,
  narita_t2:{name:'成田國際機場 第二航廈',jp:'成田国際空港 第2ターミナル',address:'千葉県成田市古込1-1',lat:35.7647,lng:140.3864,prec:'approx',intro:'去程抵達、回程出境的機場航廈。'},
  welco:{name:'Hotel Welco Narita',jp:'ホテルウェルコ成田',address:'千葉県成田市花崎町818-1',lat:35.776609,lng:140.314892,prec:'verified',intro:'DAY 1 住宿，位於成田市區，抵達機場後搭電車前往入住。'},
  oshino:{name:'忍野八海',jp:'忍野八海',address:'山梨県南都留郡忍野村忍草',lat:35.460458,lng:138.832299,prec:'verified',intro:'富士山融雪經地層過濾後湧出的八處池水，是世界文化遺產「富士山」的構成資產之一，可一邊散步一邊眺望富士山。'},
@@ -1719,9 +2222,13 @@ const RULES=[
  ['2027-01-01',/^忍野八海(?!.*→)/,'oshino','drive'],
  ['2027-01-01',/^榛之木林|^榛の木林/,'hannoki','walk'],
  ['2027-01-01',/^午餐/,'lunch',null],
+ [lake.parkDate,/^河口湖音樂與森林美術館/,'music','drive'],
  ['2027-01-01',/^河口湖大石公園/,'oishi','drive'],
  ['2027-01-01',/^抵達飯店/,'fuji_matsuen','drive'],
  ['2027-01-02',/^飯店早餐/,'fuji_matsuen',null],
+ [lake.date,/^山梨縣立富士山世界遺產中心/,'heritage','drive'],
+ [lake.date,/^FUJIYAMA COOKIE 本店/,'cookie','walk'],
+ [lake.date,/^山梨寶石博物館/,'gem','drive'],
  ['2027-01-02',/^河口湖富士山全景纜車/,'ropeway','drive'],
  ['2027-01-02',/^天晴河口湖遊覽船/,'cruise','walk'],
  ['2027-01-02',/^午餐/,'lunch',null],
@@ -1760,8 +2267,12 @@ function buildSpots(di){
       used.add(r);
       let key=r[2],base=PLACES[key];
       if(key==='lunch'||key==='dinner'){const L=key==='lunch'?'中餐':'晚餐';key=key+':'+d.date;base={name:L+'（地點待安排）',jp:'',address:'',tbd:true,intro:L+'地點尚未決定，可在行程頁的「餐點推薦」直接選一間。'}}
-      const place=Object.assign({},base,md.places[key]||{});
-      out.push({date:d.date,dayIdx:di,key,eventId:e.id,eventIdx:ei,time:e.time,title,tag:e.tag||place.fallbackTag||'',place,via:r[3]||null,from:r[4]||null,tbd:!!place.tbd&&!hasLL(place)&&!place.address});
+      const place=Object.assign({},base,key==='lunch:'+lake.parkDate&&/びわ|天祥庵|小作/.test(md.places[key]?.query||'')?{}:md.places[key]||{});
+      if(key==='lunch:'+lake.parkDate&&place.query==='はんのき食堂 忍野八海'&&!hasLL(place)){
+        // Restaurant and folk museum share the same address. Navigate by name.
+        Object.assign(place,{lat:PLACES.hannoki.lat,lng:PLACES.hannoki.lng,prec:'approx'});
+      }
+      out.push({date:d.date,dayIdx:di,key,eventId:e.id,eventIdx:ei,time:e.time,title,tag:e.tag||place.fallbackTag||'',place,via:key==='cruise'&&lake.mode()==='rope'?'drive':r[3]||null,from:r[4]||null,tbd:!!place.tbd&&!hasLL(place)&&!place.address});
       break;
     }
   });
@@ -1792,7 +2303,7 @@ function navUrl(s,mode){
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}&travelmode=${MODES[mode||s.via||dayMode(trip().days[s.dayIdx])].g}`;
 }
 function dayRouteUrl(di){
-  const spots=buildSpots(di).filter(s=>queryOf(s.place)&&hasLL(s.place));
+  const spots=buildSpots(di).filter(s=>queryOf(s.place)&&(hasLL(s.place)||s.place.query));
   if(spots.length<2)return '';
   const pts=spots.map(s=>queryOf(s.place)),o=pts[0],dst=pts[pts.length-1];let mid=pts.slice(1,-1);
   while(mid.length>8)mid.splice(Math.floor(mid.length/2),1);
@@ -1935,7 +2446,7 @@ function mapBarHTML(di){
   const d=trip().days[di];if(!d)return '';
   const url=dayMode(d)==='drive'?dayRouteUrl(di):'';
   return `<div class="mb-main"><b>DAY ${di+1}｜${esc(d.label)}　${esc(d.theme||'')}</b><span>${esc(d.transport||'')}${d.hours?'・'+esc(d.hours):''}${d.depart?'・預計出發 '+esc(d.depart):''}</span></div>
-  <div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google Maps 當日路線</a>`:''}<button class="btn primary" type="button" data-act="live">今日旅行模式</button></div>`;
+  <div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Google Maps 當日路線</a>`:''}<button class="btn primary" type="button" data-act="live">今日旅行模式</button></div>${lake.jump(d)}`;
 }
 function spotListHTML(spots,live){
   if(!spots.length)return '<p class="small">這一天沒有可對應到地圖的景點。</p>';
@@ -2077,7 +2588,7 @@ function renderLive(opts={}){
     const ns=next||current,hasM=ns.meet;
     left+=`<div class="card lv-meet"><span class="small">MEETING POINT</span><h3 style="margin:2px 0 8px">集合資訊</h3><dl style="display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0"><dt class="small">下一站</dt><dd style="margin:0">${esc(ns.place.name)}</dd><dt class="small">集合地址</dt><dd style="margin:0;overflow-wrap:anywhere">${ns.place.address?esc(ns.place.address):'<span class="small">尚未確認</span>'}</dd>${hasM?`<dt class="small">集合時間</dt><dd style="margin:0">${esc(ns.meet)}</dd>`:''}</dl><div class="actions" style="margin-top:12px">${ns.place.address?`<button class="btn" type="button" data-act="copy" data-text="${esc(ns.place.address)}">一鍵複製地址</button>`:''}${navUrl(ns,ns.via||dayMode(d))?`<a class="btn" href="${esc(navUrl(ns,ns.via||dayMode(d)))}" target="_blank" rel="noopener">Google Maps 導航</a>`:''}</div></div>`;
   }
-  $('#liveBody').innerHTML=prev+prog+`<div class="lv-grid" style="margin-top:18px"><div style="display:grid;gap:18px">${left}</div><div class="card lv-list"><h3 style="margin:0 0 10px;font-family:var(--f-round);font-weight:900;font-size:1rem;letter-spacing:.08em">今日景點</h3>${spotListHTML(spots,true)}<div class="lv-reset"><button class="btn sm danger" type="button" data-act="reset">重設今日打卡</button></div></div></div>`;
+  $('#liveBody').innerHTML=prev+lake.jump(d)+prog+`<div class="lv-grid" style="margin-top:18px"><div style="display:grid;gap:18px">${left}</div><div class="card lv-list"><h3 style="margin:0 0 10px;font-family:var(--f-round);font-weight:900;font-size:1rem;letter-spacing:.08em">今日景點</h3>${spotListHTML(spots,true)}<div class="lv-reset"><button class="btn sm danger" type="button" data-act="reset">重設今日打卡</button></div></div></div>`;
   $$('#liveBody .lv-list .spot-main').forEach(b=>b.onclick=()=>{ui.liveSel=+b.parentElement.dataset.i;renderLive({keep:true})});
   refreshTeaser();
 }
@@ -2179,6 +2690,7 @@ function init(){
   updateBadge();new MutationObserver(updateBadge).observe(document.body,{attributes:true,attributeFilter:['class']});
   /* 導覽：原本的 nav() 已切換頁面，這裡只負責渲染新頁面內容 */
   $$('[data-page="map"]').forEach(b=>b.addEventListener('click',()=>{const j=ui.pendingJump;ui.pendingJump=null;if(j)renderMap({day:j.day,sel:j.sel,zoomTo:j.zoomTo});else renderMap();const m=ui.map;if(m)setTimeout(()=>m.invalidateSize(),60)}));
+  window.addEventListener('lakechange',()=>{ui.liveSel=null;refreshTeaser()});
   $('#goLive').addEventListener('click',()=>renderLive());
   $('#homeLiveBtn').onclick=()=>goPage('live');
   $('#mapLiveBtn').onclick=()=>{ui.liveDay=ui.mapDay;goPage('live');renderLive({day:ui.mapDay,resetSel:true})};
@@ -2208,21 +2720,21 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (()=>{'use strict';
 /* 餐點推薦：依當天路線挑店，可「選這間」→ 行程、今日旅行模式與地圖站點會自動帶入；附 Google 地圖導航與路線。
    營業時間來自網路整理資料，非各店官方公告；年始（12/31–1/3）請先電話或 Google 地圖確認。 */
-const P={welco:[35.776609,140.314892],hannoki:[35.459531,138.829635],oishi:[35.523766,138.746947],cruise:[35.503752,138.770524],asama:[35.530964,138.775033],villa:[35.705338,139.781925],ameyoko:[35.709474,139.774682],shop:[35.7138,139.7774],yaki:[35.708847,139.776062],narita:[35.7647,140.3864]};
+const P={oshino:[35.460458,138.832299],music:[lake.music.lat,lake.music.lng],gem:[lake.gem.lat,lake.gem.lng],heritage:[lake.whc.lat,lake.whc.lng],cookie:[lake.cookie.lat,lake.cookie.lng],welco:[35.776609,140.314892],hannoki:[35.459531,138.829635],oishi:[35.523766,138.746947],cruise:[35.503752,138.770524],asama:[35.530964,138.775033],villa:[35.705338,139.781925],ameyoko:[35.709474,139.774682],shop:[35.7138,139.7774],yaki:[35.708847,139.776062],narita:[35.7647,140.3864]};
 const MEALS=[
  {id:'d0dinner',day:0,re:/晚餐/,spot:'dinner:2026-12-31',mode:'walking',from:'welco',to:'welco',nameF:'從 Hotel Welco',nameT:'回飯店',title:'晚餐推薦｜京成成田站前（飯店步行 1–3 分鐘）',lead:'21:00 才用餐，且是跨年夜；建議直接在飯店一帶解決，不再移動。',items:[
   {n:'個室海鮮居酒屋 まっすぐ',t:'海鮮・和食',a:'成田站前（步行約 30 秒）',d:'成田站步行約 30 秒，主打當季海鮮與地酒，有包廂，適合 9 人。',q:'まっすぐ 成田駅前 個室海鮮居酒屋'},
   {n:'居酒屋 まちのや',t:'居酒屋',a:'京成成田站前（步行約 1 分）',d:'京成成田站前步行約 1 分鐘，有地爐式座位，菜色選擇多。',q:'居酒屋 まちのや 京成成田駅'},
   {n:'MEAT STAND Grill＆Bar',t:'烤肉・輕食',a:'京成成田站（步行約 1 分）',d:'京成成田站步行約 1 分鐘，適合想吃肉、不想坐太久的人。',q:'MEAT STAND Grill&Bar 成田'}],
   tip:'跨年夜多數居酒屋會提早客滿或縮短營業，建議到飯店 Check-in 前先用 Google 地圖打電話預約；備案是飯店附近的便利商店。'},
- {id:'d1lunch',day:1,re:/^午餐$/,spot:'lunch:2027-01-01',mode:'driving',from:'hannoki',to:'oishi',nameF:'從資料館',nameT:'再往大石公園',title:'午餐推薦｜忍野八海周邊（步行／車程數分鐘內）',lead:'11:30 抵達後逛完八海與資料館，約 12:45 用餐；以蕎麥麵為主的在地店。',items:[
-  {n:'池本茶屋',t:'蕎麥麵・岩魚',a:'山梨県南都留郡忍野村（忍野八海中心地帶）',d:'位在忍野八海中心地帶，可吃手打蕎麥麵與鹽烤岩魚、山女魚，逛完池水最順路。約 ¥1,000–1,999。',q:'池本茶屋 忍野八海'},
-  {n:'麵處びわ',t:'蕎麥麵・烏龍麵',a:'山梨県南都留郡忍野村（忍野八海附近）',d:'忍野八海附近，公休日為週四（1/1 是週五）。約 ¥1,000–1,999。',q:'麺処びわ 忍野'},
-  {n:'天祥庵',t:'手打蕎麥麵',a:'山梨県南都留郡忍野村（山中湖 IC 方向）',d:'靠山中湖方向，距山中湖 IC 車程約 10 分鐘，公休日週三。約 ¥1,000–1,999。',q:'天祥庵 忍野村 蕎麥'},
-  {n:'備案：甲州ほうとう小作 河口湖店',t:'ほうとう',a:'山梨県南都留郡富士河口湖町船津1638-1',d:'官網標示全年無休、11:00–20:00，在河口湖船津，位於去大石公園的路上；若忍野店家元旦休息可改這間。',q:'甲州ほうとう小作 河口湖店'}],
-  tip:'元旦是店家最常休息的日子，這幾間都沒查到 1/1 的公告，前一天請務必打電話或看 Google 地圖確認；9 人建議先預約。'},
- {id:'d2lunch',day:2,re:/^午餐$/,spot:'lunch:2027-01-02',mode:'driving',from:'cruise',to:'asama',nameF:'從遊覽船碼頭',nameT:'再往河口淺間神社',title:'午餐推薦｜河口湖船津～河口（纜車、遊船與淺間神社之間）',lead:'遊船後 11:25 用餐，之後去河口淺間神社再回東京，三間都在這段路線上。',items:[
-  {n:'甲州ほうとう小作 河口湖店',t:'ほうとう',a:'山梨県南都留郡富士河口湖町船津1638-1',d:'船津，與遊覽船碼頭同一區。官網標示全年無休、11:00–20:00（最後點餐 19:30）。',q:'甲州ほうとう小作 河口湖店'},
+ {id:'d1lunch',day:1,re:/^午餐$/,spot:'lunch:2027-01-01',mode:'driving',from:'hannoki',to:'oishi',nameF:'從資料館',nameT:'再往大石公園',title:'午餐推薦｜忍野八海周邊（步行／車程數分鐘內）',lead:'約 12:45 用餐。可先詢問資料館旁的はんのき食堂，確認 9 人座位。',items:[
+  {n:'池本茶屋',t:'蕎麥麵・岩魚',a:'山梨県南都留郡忍野村（忍野八海中心地帶）',d:'忍野八海池本公告年節無休，茶屋供餐仍請現場確認，可吃手打蕎麥麵與鹽烤岩魚、山女魚，逛完池水最順路。約 ¥1,000–1,999。',q:'池本茶屋 忍野八海'},
+  // Preserve previous restaurant indices 1–3 for closed shops.
+  ,,,
+  {n:'はんのき食堂',t:'餺飥麵・蕎麥麵',a:'山梨県南都留郡忍野村忍草265',d:'鄰近資料館，1/1 預計營業，食材售完提早打烊。可先打 0555-84-2587 確認 9 人座位。',q:'はんのき食堂 忍野八海'}],
+  tip:'びわ、天祥庵和小作 1/1 休息。午餐前先確認候位時間，若需久等，考慮分桌。'},
+ {id:'d2lunch',day:2,re:/^午餐$/,spot:'lunch:2027-01-02',mode:'driving',from:'cruise',to:'asama',nameF:'從遊覽船碼頭',nameT:'再往河口淺間神社',title:'午餐推薦｜河口湖船津～河口（纜車、遊船與淺間神社之間）',lead:'遊船後 11:25 集合前往用餐，之後去河口淺間神社再回東京，三間都在這段路線上。',items:[
+  {n:'甲州ほうとう小作 河口湖店',t:'ほうとう',a:'山梨県南都留郡富士河口湖町船津1638-1',d:'船津，與遊覽船碼頭同一區。1/2 恢復正常營業，通常 11:00–20:00（最後點餐 19:30）。',q:'甲州ほうとう小作 河口湖店'},
   {n:'ほうとう蔵 歩成 河口湖店',t:'ほうとう',a:'山梨県南都留郡富士河口湖町船津6931',d:'船津，11:00–21:00（最後點餐 20:30），營業時間長，遇延誤也能吃到。',q:'ほうとう蔵 歩成 河口湖店'},
   {n:'海鮮ほうとう專門店 ほうとう研究所',t:'海鮮ほうとう',a:'山梨県南都留郡富士河口湖町河口2746-1',d:'河口湖畔、河口地區，離下一站河口淺間神社很近。11:00–19:00，全年無休。',q:'ほうとう研究所 河口湖'}],
   tip:'吃完要趕回東京，用餐控制在 60 分鐘內。ほうとう（味噌煮烏龍）份量大，可 2–3 人分一鍋；不吃味噌的人可點定食或烏龍麵。營業時間為網路資料，年始請再確認。'},
@@ -2308,7 +2820,19 @@ function applyMapOverride(m,it){
   jset(KEY_MAP,md);
 }
 function build(m){
-  const sel=picks()[m.id];
+  if(m.id==='d1lunch'&&lake.isMusic()){
+    const early=lake.early();
+    m={...m,from:early?'oshino':'hannoki',nameF:early?'從忍野八海':'從資料館',to:'music',nameT:'再往美術館',lead:(early?'12:10':'12:45')+' 午餐，預計 '+(early?'13:00':'13:35')+' 出發去美術館。先確認 9 人候位時間。'};
+  }
+  if(m.id==='d2lunch'&&lake.warm(lake.mode())){
+    const from=lake.mode()==='gem'?'gem':'heritage';
+    m={...m,from,to:'villa',nameF:from==='gem'?'從寶石博物館':'從遺產中心',nameT:'上野飯店',title:'避寒午餐｜河口湖熱湯麵',lead:'推薦步成河口湖店，1/2 恢復正常營業。先確認 9 人候位時間，午餐後直返上野。',
+      items:m.items.map((x,i)=>({...x,d:['小作河口湖店不接受預約，戶外排隊時改去別家。','通常 11:00 開門。先打 0555-25-6180 詢問能否分桌、在室內等候。','位於湖的另一側，若不想繞路，優先選前兩家。'][i]})),tip:'年初可能客滿，請司機先確認能停靠的位置，不必全員在戶外等車。'};
+  }else if(m.id==='d2lunch'&&['boat','both'].includes(lake.mode())){
+    const from=lake.mode()==='both'?'heritage':'cookie';
+    m={...m,from,nameF:from==='heritage'?'從遺產中心':'從山麓餅乾店',title:'午餐推薦｜河口湖周邊',lead:'11:25 用餐，出發前先確認 9 人座位。回程塞車時可跳過神社。'};
+  }
+  const saved=picks()[m.id],sel=m.items[saved]?saved:null;
   const d=document.createElement('details');d.className='meal-picks'+(sel!=null?' has-pick':'')+(m.kind?' k-'+m.kind:'');d.dataset.mid=m.id;
   const chosen=sel!=null&&m.items[sel];
   const icon=m.kind==='shop'?'🛍 ':m.kind==='cafe'?'☕ ':m.kind==='walk'?'🚶 ':'🍽 ';
@@ -2442,7 +2966,7 @@ const routeCorrections = {
   "2027-01-01": [
     ["08:30–11:10","成田 → 忍野八海｜預估車程 2 小時 40 分","08:30–11:30","成田飯店 → 忍野八海｜門到門規劃約 2 小時 40 分～3 小時 15 分；11:30 為行程目標，參考抵達 11:10–11:45"],
     ["11:10–12:10","忍野八海｜停留 60 分鐘・湧泉、村落、拍照","11:30–12:20","忍野八海｜湧泉、村落、拍照；依抵達時間調整停留"],
-    ["12:10–12:40","榛之木林民俗資料館｜停留 30 分鐘・同區步行參觀","12:20–12:45","榛之木林民俗資料館｜與忍野八海同區，步行約 5–10 分鐘（依起點）；館方不定休，元旦開館待確認"],
+    ["12:10–12:40","榛之木林民俗資料館｜停留 30 分鐘・同區步行參觀","12:20–12:45","榛之木林民俗資料館｜與忍野八海同區，步行約 5–10 分鐘（依起點）；忍野村公告元旦預計開館"],
     ["12:40–13:40","午餐｜忍野八海周邊・停留 60 分鐘","12:45–13:35","午餐｜忍野八海周邊，店家待定"],
     ["13:40–14:00","忍野八海 → 大石公園｜車程約 20 分鐘","13:35–14:10","忍野八海 → 河口湖大石公園｜預留約 35 分鐘，含年節路況與上下車；規劃範圍 25–40 分鐘"],
     ["14:00–14:45","河口湖大石公園｜停留 45 分鐘・湖景、拍照","14:10–14:50","河口湖大石公園｜湖景、拍照；延誤時縮短停留以保留入住緩衝"],
@@ -2454,7 +2978,7 @@ const routeCorrections = {
     ["09:00–10:30","河口湖富士山全景纜車｜停留 90 分鐘・展望台、拍照","09:15–10:30","河口湖富士山全景纜車｜單程搭乘約 3 分鐘。這段含買票、排隊、往返與展望台停留；開場及運轉以當日公告為準"],
     ["10:30–10:45","纜車 → 遊覽船碼頭｜車程約 15 分鐘","10:30–10:45","纜車山麓站 → 天晴遊覽船碼頭｜步行穿越馬路，預留 15 分鐘供全組集合與過街"],
     ["10:45–11:30","天晴河口湖遊覽船｜停留 45 分鐘・含候船時間","10:45–11:25","天晴河口湖遊覽船｜冬季班表目標 11:00 開船，航程約 20 分鐘；11:30 為候補，遇天候或客滿須調整"],
-    ["11:30–12:30","午餐｜河口湖周邊・停留 60 分鐘","11:25–12:25","午餐｜河口湖周邊，店家待定。若搭候補船，可縮短或取消神社停留"],
+    ["11:30–12:30","午餐｜河口湖周邊・停留 60 分鐘","11:25–12:25","午餐｜下船後集合前往餐廳，含移動與等候。若搭候補船，可縮短或取消神社停留"],
     ["12:30–13:00","前往河口淺間神社｜車程約 30 分鐘","12:25–12:50","午餐地點 → 河口淺間神社｜店家未定，先預留 25 分鐘含乘車與停車；若塞車直接返東京"],
     ["13:00–14:00","河口淺間神社｜停留 60 分鐘・參拜、散步、拍照","12:50–13:20","河口淺間神社｜彈性停留約 30 分鐘；司機判斷回程可能延誤時跳過","flex"],
     ["14:00–16:30","河口湖 → 東京上野｜車程約 2.5 小時","13:20–17:30","河口湖 → 東京上野｜年節先抓約 3–4 小時，保留至 18:30 的到站緩衝；有塞車風險時午餐後提早出發"],
@@ -2504,6 +3028,7 @@ function reviseRoutePlan(data) {
     const corrections=routeCorrections[day.date];
     if(!corrections)continue;
     for(const event of day.events){
+      if(day.date===lake.parkDate&&event.title==='榛之木林民俗資料館｜與忍野八海同區，步行約 5–10 分鐘（依起點）；館方不定休，元旦開館待確認')event.title=corrections.find(row=>row[3].startsWith('榛之木林'))[3];
       const row=corrections.find(([time,title])=>event.time===time&&event.title===title);
       if(!row)continue;
       event.time=row[2];
@@ -2538,24 +3063,75 @@ const routeReview = {
   ]
 };
 function routeReviewHTML(date) {
-  const rows=routeReview[date];
+  let rows=routeReview[date];
+  if(date===lake.parkDate&&lake.isMusic()){
+    rows=[rows[0],[lake.early()?'忍野八海 → 午餐 → 美術館':'忍野八海 → 資料館 → 午餐 → 美術館','午餐後直往河口湖北岸，不加停大石公園。',[['忍野村公告',lake.oshinoOpen],['元旦開館公告',lake.musicOpen],['美術館交通','https://kawaguchikomusicforest.jp/access/']]],
+    ['美術館 → 山中湖飯店','最晚 15:10 出發，預留 50 分鐘車程、30 分鐘緩衝。',[['富士松園酒店','https://fujimatsuzono.com/']]]];
+  }
+  if(date===lake.date&&lake.mode()!=='normal'){
+    const m=lake.mode(),place=lake.stop(m);
+    rows=[[lake.options[m][1],lake.options[m][2],[[place.name,place.site],['纜車公告','https://www.mtfujiropeway.jp/'],['遊船班表','https://www.fujigokokisen.jp/contents/sp/appare/price.php']]],...rows.slice(1)];
+    if(lake.warm(m))rows=[
+      [place.name,place.intro,[[place.name,place.site],m==='gem'?['元旦連假公告',lake.holiday]:['南館展示','https://www.fujisan-whc.jp/guide/south.html']]],
+      ['熱午餐 → 上野','12:25 直接返東京，視路況調整。',[['步成年初營業',lake.funari],['步成河口湖店','https://www.funari.jp/shop/kawaguchiko_yamanakako'],['小作河口湖店','https://www.kosaku.co.jp/tenpo-kawagutikoten']]]
+    ];
+  }
   if(!rows)return '';
   const list=rows.map(([title,note,sources])=>{
     const links=sources.map(([label,url])=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>').join(' ・ ');
     return '<li><strong>'+esc(title)+'</strong><br>'+esc(note)+'<br>'+links+'</li>';
   }).join('');
   return '<details class="card c12 itinerary-source"><summary>路線核對與來源</summary>'+
-    '<p>2026/12/10 核對。車程區間為規劃估計；未定店家、接送點與當日路況會影響實際時間。班表、航班及營業狀態以當日公告或訂位為準。</p><ul>'+list+'</ul></details>';
+    '<p>車程區間為規劃估計；未定店家、接送點與當日路況會影響實際時間。班表、航班及營業狀態以當日公告或訂位為準。</p><ul>'+list+'</ul></details>';
 }
 const CLEAN_TEMPLATE='<!doctype html>'+document.documentElement.outerHTML;let state=window.__PUBLIC_DATA__?{...structuredClone(defaults),...window.__PUBLIC_DATA__,mode:'viewer',expenses:[],favorites:[],checkDone:{}}:reviseV4(reviseRoutePlan(reviseSchedule(load()))); function load(){try{const x=JSON.parse(localStorage.getItem(NS));if(x&&x.version===1){const data=x.data;if(data.itineraryVersion!==2){data.days=structuredClone(updatedDays);data.itineraryVersion=2;data.transports=data.transports||structuredClone(defaults.transports);['包車 8 小時｜08:30–16:30','包車 10 小時｜08:30–18:30','機場接送｜09:30 出發'].forEach((base,i)=>{data.transports[i]=data.transports[i]||structuredClone(defaults.transports[i]);data.transports[i].base=base});}return data}}catch{}const fresh=structuredClone(defaults);fresh.days=structuredClone(updatedDays);fresh.itineraryVersion=2;fresh.transports[0].base='包車 8 小時｜08:30–16:30';fresh.transports[1].base='包車 10 小時｜08:30–18:30';fresh.transports[2].base='機場接送｜09:30 出發';return fresh} let storeFailed=false;function save(){
   if(window.__PUBLIC_DATA__)return;
   try{localStorage.setItem(NS,JSON.stringify({version:1,data:state}));storeFailed=false}
   catch{storeFailed=true;toast('未儲存，請下載完整備份')}
 } function toast(s){const t=document.querySelector('#toast');t.textContent=storeFailed?"未儲存，請下載完整備份":s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+lake.bind(()=>state);
+function lakeOverview(){
+  const parkCell=document.querySelector('#tripOverview [data-overview="1"] td:nth-child(2)');
+  if(parkCell)parkCell.textContent='忍野八海、'+(lake.isMusic()?'音樂與森林美術館':'大石公園')+'、山中湖';
+  const cell=document.querySelector('#tripOverview [data-overview="2"] td:nth-child(2)');
+  if(cell)cell.textContent=lake.mode()==='normal'?'纜車、遊覽船、淺間神社、返回上野':lake.options[lake.mode()][1]+(lake.warm(lake.mode())?'、直返上野':'、淺間神社（彈性）、返回上野');
+  const shortcut=document.querySelector('#weather [data-lake-jump]');
+  if(shortcut)shortcut.firstChild.textContent='河口湖備案 · '+lake.options[lake.mode()][0]+' ';
+}
+document.addEventListener('click',ev=>{
+  const parkJump=ev.target.closest('[data-park-jump]');
+  if(parkJump||ev.target.closest('[data-lake-jump]')){
+    const i=state.days.findIndex(d=>d.date===(parkJump?lake.parkDate:lake.date));
+    if(i<0)return;
+    state.selectedDay=i;save();renderItinerary();renderHome();nav('itinerary');
+    const panel=document.querySelector('#lakePlan');
+    panel.scrollIntoView({block:'start',behavior:'instant'});
+    panel.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+    return;
+  }
+  const park=ev.target.closest('button[data-park]'),early=ev.target.closest('[data-early]');
+  if(park||early){
+    if(park&&park.getAttribute('aria-pressed')==='true')return;
+    if(early)state.parkEarly=early.checked;
+    else state.parkMode=park.dataset.park;
+    save();renderItinerary();renderHome();lakeOverview();
+    window.dispatchEvent(new Event('lakechange'));
+    document.querySelector(early?'#lakePlan [data-early]':'#lakePlan [aria-pressed=true]').focus({preventScroll:true});
+    toast(lake.isMusic()?(lake.early()?'已改為 13:40 入館':'已改為 14:10 入館'):'已恢復大石公園行程');
+    return;
+  }
+  const b=ev.target.closest('button[data-lake]');
+  if(!b||b.dataset.lake===lake.mode()||!Object.hasOwn(lake.options,b.dataset.lake))return;
+  state.lakeMode=b.dataset.lake;
+  save();renderItinerary();renderHome();lakeOverview();
+  window.dispatchEvent(new Event('lakechange'));
+  document.querySelector('#lakePlan [aria-pressed=true]').focus({preventScroll:true});
+  toast(lake.mode()==='normal'?'已恢復河口湖原行程':'已切換至'+lake.options[lake.mode()][1]);
+});
 if(state.hotels&&state.hotels.length>=3){Object.assign(state.hotels[0],{day:'DAY 1',name:'Hotel Welco Narita',jp:'ホテルウェルコ成田',address:'千葉県成田市花崎町818-1'});Object.assign(state.hotels[1],{day:'DAY 2',name:'富士松園酒店',jp:'富士松園ホテル',address:'山梨県南都留郡山中湖村山中195'});Object.assign(state.hotels[2],{day:'DAY 3・4',name:'Villa Fontaine Tokyo Ueno Okachimachi',jp:'',address:'東京都台東區小島2-4-4'})}
 function nav(page){if(state.mode==='viewer'&&['budget','japanese','checklist'].includes(page))page='more';document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+page));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===page||(x.dataset.page==='more'&&['info','japanese','checklist'].includes(page))));scrollTo({top:0,behavior:'instant'});if(page==='home')renderHome();if(page==='budget')renderBudget();if(page==='japanese')renderPhrases();if(page==='checklist')renderChecks();if(page==='info')renderInfo()} document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{nav(b.dataset.page);if(b.dataset.jump&&(!document.body.classList.contains('viewer')||!b.classList.contains('admin-only')))document.getElementById(b.dataset.jump)?.scrollIntoView({block:'center'});});
 function setMode(mode){state.mode=mode;document.body.classList.toggle('viewer',mode==='viewer');document.querySelector('#modeBtn').textContent=mode==='admin'?'家人瀏覽':'返回管理';if(mode==='viewer'&&document.querySelector('#page-budget.active,#page-japanese.active,#page-checklist.active'))nav('home');renderItinerary();save()} document.querySelector('#modeBtn').onclick=()=>setMode(state.mode==='admin'?'viewer':'admin');
-function countdown(){const today=new Date(japanDate()),start=new Date('2026-12-31'),end=new Date('2027-01-04');let k,t;if(today<start){k=Math.ceil((start-today)/86400000);t='距離 2026/12/31 出發'}else if(today<=end){k='旅行中';t='一起享受東京家族旅行！'}else{k='完成';t='旅程已完成，回憶永久收藏'}document.querySelector('#countdown').textContent=k;document.querySelector('#countText').textContent=t}
+function countdown(){const today=new Date(japanDate()),start=new Date('2026-12-31'),end=new Date('2027-01-04');let k,t;if(today<start){k=Math.ceil((start-today)/86400000);t='距離 2026/12/31 出發'}else if(today<=end){k='旅行中';t='一起享受東京家族旅行！'}else{k='完成';t='旅程已完成，回憶永久收藏'}document.querySelector('#tripStatus').textContent=typeof k==='number'?'距出發 '+k+' 天':today<=end?'DAY '+(1+Math.round((today-start)/86400000))+' / 5':'旅程結束'}
 function tabs(el){
   el.innerHTML=tripDayButtons(state.days,state.selectedDay,japanDate(),esc);
   el.querySelectorAll('button').forEach(b=>b.onclick=()=>{
@@ -2569,9 +3145,9 @@ function tabs(el){
 }
 function eventHTML(e,editable=false){
   const [title,...summary]=String(e.title??'').split('｜');
-  return `<div class="event"><div class="event-head"><div><b>${esc(e.time)}</b><div class="event-title">${esc(title)}</div>${summary.length?`<p class="event-subtitle">${esc(summary.join('｜'))}</p>`: ''}</div><div>${e.tag==='flex'?`<span class="tag ${e.tag}">彈性安排</span>`:''}${editable?`<details class="event-menu"><summary aria-label="行程操作">⋯</summary><button class="btn sm edit-event" data-id="${e.id}">編輯</button> <button class="btn sm danger del-event" data-id="${e.id}">刪除</button></details>`:''}</div></div></div>`}
-function renderHome(){tabs(document.querySelector('#homeDayTabs'));const d=state.days[state.selectedDay];document.querySelector('#todayTitle').textContent=`DAY ${state.selectedDay+1}｜${d.theme}`;document.querySelector('#todayPlan').innerHTML=`<div class="timeline">${d.events.slice(0,4).map(e=>eventHTML(e)).join('')}</div>`;const all=Object.entries(state.checks).flatMap(([group,items])=>items.map(item=>group+'::'+item));document.querySelector('#homeTodoProgress').textContent='待辦 '+all.filter(key=>state.checkDone[key]).length+'／'+all.length+' 完成';}
-function renderItinerary(){tabs(document.querySelector('#dayTabs'));const d=state.days[state.selectedDay];document.querySelector('#itineraryView').innerHTML=`<div class="grid"><div class="card c4 yellow"><span class="small">DAY ${state.selectedDay+1}</span><h2>${esc(d.label)}</h2><p>${esc(d.theme)}</p><p><span class="tag ${d.transport.includes('包車')?'car':d.transport.includes('電車')?'train':'yellow'}">${esc(d.transport)}</span></p>${d.hours?`<b>${esc(d.hours)}</b><br>`:''}${d.depart?`<span class="day-depart">預計出發 ${esc(d.depart)}</span>`:''}</div><div class="card c8 blue"><div class="timeline">${d.events.map(e=>eventHTML(e,state.mode==='admin')).join('')}</div></div>${d.hotel?`<div class="card c6 green"><h3>住宿</h3>${esc(d.hotel).replaceAll('｜','<br>')}</div>`:''}<div class="card ${d.hotel?'c6':'c12'} pink notice"><h3>今日提醒</h3>${esc(d.notes)}</div>${routeReviewHTML(d.date)}</div>`;bindEvents()}
+  return `<div class="event${e.temporary?' lake-stop':''}"><div class="event-head"><div><b>${esc(e.time)}</b>${e.temporary?'<span class="lake-caption">備案</span>':''}<div class="event-title">${esc(title)}</div>${summary.length?`<p class="event-subtitle">${esc(summary.join('｜'))}</p>`: ''}</div><div>${e.tag==='flex'?`<span class="tag ${e.tag}">彈性安排</span>`:''}${editable&&!e.temporary?`<details class="event-menu"><summary aria-label="行程操作">⋯</summary><button class="btn sm edit-event" data-id="${e.id}">編輯</button> <button class="btn sm danger del-event" data-id="${e.id}">刪除</button></details>`:''}</div></div></div>`}
+function renderHome(){tabs(document.querySelector('#homeDayTabs'));const d=lake.project(state.days[state.selectedDay]);document.querySelector('#todayTitle').textContent=`DAY ${state.selectedDay+1}｜${d.theme}`;document.querySelector('#todayPlan').innerHTML=`<div class="timeline">${d.events.slice(0,4).map(e=>eventHTML(e)).join('')}</div>`;const all=Object.entries(state.checks).flatMap(([group,items])=>items.map(item=>group+'::'+item));document.querySelector('#homeTodoProgress').textContent='待辦 '+all.filter(key=>state.checkDone[key]).length+'／'+all.length+' 完成';}
+function renderItinerary(){tabs(document.querySelector('#dayTabs'));const d=lake.project(state.days[state.selectedDay]);document.querySelector('#itineraryView').innerHTML=`${lake.panel(d)}<div class="grid"><div class="card c4 yellow"><span class="small">DAY ${state.selectedDay+1}</span><h2>${esc(d.label)}</h2><p>${esc(d.theme)}</p><p><span class="tag ${d.transport.includes('包車')?'car':d.transport.includes('電車')?'train':'yellow'}">${esc(d.transport)}</span></p>${d.hours?`<b>${esc(d.hours)}</b><br>`:''}${d.depart?`<span class="day-depart">預計出發 ${esc(d.depart)}</span>`:''}${lake.check(d)}</div><div class="card c8 blue"><div class="timeline">${d.events.map(e=>eventHTML(e,state.mode==='admin')).join('')}</div></div>${d.hotel?`<div class="card c6 green"><h3>住宿</h3>${esc(d.hotel).replaceAll('｜','<br>')}</div>`:''}<div class="card ${d.hotel?'c6':'c12'} pink notice"><h3>今日提醒</h3>${esc(d.notes)}</div>${routeReviewHTML(d.date)}</div>`;bindEvents()}
 function bindEvents(){document.querySelectorAll('.edit-event').forEach(b=>b.onclick=()=>openEvent(b.dataset.id));document.querySelectorAll('.del-event').forEach(b=>b.onclick=()=>{if(confirm('確定刪除此行程？原始資料可透過完整備份保存。')){const d=state.days[state.selectedDay];d.events=d.events.filter(e=>e.id!==b.dataset.id);save();renderItinerary();renderHome()}})}
 function openEvent(eid){const d=state.days[state.selectedDay],e=d.events.find(x=>x.id===eid);openModal(`<h2>${e?'編輯':'新增'}行程</h2><div class="formgrid"><label class="field">時間<input id="eTime" value="${esc(e?.time||'時間待安排')}"></label><label class="field">標籤<select id="eTag"><option value="">一般</option><option value="must" ${e?.tag==='must'?'selected':''}>重點行程</option><option value="flex" ${e?.tag==='flex'?'selected':''}>彈性安排</option></select></label><label class="field" style="grid-column:1/-1">行程內容<textarea id="eTitle">${esc(e?.title||'')}</textarea></label></div>`,()=>{const o={id:e?.id||id(),time:val('eTime')||'時間待安排',title:val('eTitle'),tag:val('eTag')};if(!o.title)return toast('請輸入行程內容');if(e)Object.assign(e,o);else d.events.push(o);save();renderItinerary();renderHome();return true})}
 document.querySelector('#addEventBtn').onclick=()=>openEvent();
@@ -2900,7 +3476,7 @@ document.querySelector('#exportCsvBtn').onclick=()=>{const dayNo=d=>{const i=sta
 document.querySelector('#backupBtn').onclick=()=>download('tokyo-family-trip-2027-backup.json',JSON.stringify({schema:'tokyo-family-trip-2027',version:1,exportedAt:new Date().toISOString(),data:state},null,2));
 document.querySelector('#restoreBtn').onclick=()=>document.querySelector('#restoreFile').click();document.querySelector('#restoreFile').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(x.schema!=='tokyo-family-trip-2027'||x.version!==1||!x.data?.days||!Array.isArray(x.data.members)||x.data.members.length!==9)throw Error();if(confirm('還原會覆蓋目前資料，確定繼續？')){state=x.data;save();location.reload()}}catch{toast('備份格式不正確')}e.target.value=''};
 document.querySelector('#publicBtn').onclick=()=>{
-  const pub={days:state.days,hotels:state.hotels,transports:state.transports,selectedDay:state.selectedDay};
+  const pub={parkMode:lake.isMusic()?"music":"oishi",parkEarly:lake.early(),lakeMode:lake.mode(),days:state.days,hotels:state.hotels,transports:state.transports,selectedDay:state.selectedDay};
   const literal=value=>JSON.stringify(value).replaceAll('<','\\u003c');
   const tag='<script>window.__PUBLIC_DATA__='+literal(pub)+';window.__HERO_ASSETS__='+literal(window.__HERO_ASSETS__||{})+';<\/script>';
   const html=CLEAN_TEMPLATE.replace(/<script type="application\/json" id="walletSeed">[\s\S]*?<\/script>/,'').replace(/<script id="heroAssetBundle"[^>]*>[\s\S]*?<\/script>/,'').replace('</head>',()=>tag+'</head>');
@@ -2909,7 +3485,7 @@ document.querySelector('#publicBtn').onclick=()=>{
 };
 function init(){setMode(state.mode);if(window.__PUBLIC_DATA__)document.querySelector('#modeBtn').style.display='none';document.querySelectorAll('nav [data-page="home"]').forEach(b=>b.classList.add('active'));countdown();const ti=state.days.findIndex(d=>d.date===japanDate());if(ti>=0)state.selectedDay=ti;renderHome();renderItinerary();renderPhrases();renderChecks();renderInfo();document.querySelectorAll('.copy').forEach(b=>b.onclick=()=>copy(b.dataset.text))}init();
 function enhancePhraseCopy(){document.querySelectorAll('.phrase').forEach(card=>{const controls=card.lastElementChild,jp=card.querySelector('.jp')?.textContent;if(!controls||!jp||controls.querySelector('.copy'))return;const b=document.createElement('button');b.className='btn copy';b.textContent='複製';b.dataset.text=jp;b.onclick=()=>copy(jp);controls.append(b)})}
-const tokyoPoster={actions:[['查看今日行程','live'],['五日行程總覽','overview']]};
+const tokyoPoster={actions:[['今日旅行','live'],['五日總覽','overview']]};
 
 
 
@@ -2995,7 +3571,8 @@ function mountTokyoPoster(){
       return b;
     }));
 }
-function addTripOverview(){if(document.querySelector('#tripOverview'))return;const rows=[['12/31（四）','桃園 → 成田、成田市區','飛機、電車','Hotel Welco Narita'],['1/1（五）','忍野八海、大石公園、山中湖','包車 8 小時','富士松園酒店'],['1/2（六）','纜車、遊覽船、淺間神社、返回上野','包車 10 小時','Villa Fontaine Ueno'],['1/3（日）','淺草、阿美橫町、上野購物','電車、步行','Villa Fontaine Ueno'],['1/4（一）','上野、成田機場、返回桃園','包車、飛機','—']];const body=rows.map((r,day)=>'<tr data-overview="'+day+'">'+r.map((v,i)=>'<td'+(i===0?'><button type="button" aria-label="查看第 '+(day+1)+' 天行程">':'>')+esc(v)+(i===0?'</button>':'')+'</td>').join('')+'</tr>').join('');const html='<div id="tripOverview" class="grid"><div class="card c8"><span class="small">TRIP AT A GLANCE</span><h2>五日行程總覽 <span class="stamp">5 DAYS</span></h2><div class="tablewrap"><table><thead><tr><th>日期</th><th>主要行程</th><th>交通</th><th>住宿</th></tr></thead><tbody>'+body+'</tbody></table></div></div><div class="card c4 pink notice"><span class="small">FIXED TIME</span><h3>重要時間</h3><p><b>12/31</b> CI108　14:25</p><p><b>1/1</b> 包車　08:30–16:30</p><p><b>1/2</b> 包車　08:30–18:30</p><p><b>1/4</b> 機場包車　09:30</p><p><b>1/4</b> CI101　14:35</p></div></div>';document.querySelector('#tokyoTheme').insertAdjacentHTML('afterend',html);
+function addTripOverview(){if(document.querySelector('#tripOverview'))return;const rows=[['12/31（四）','桃園 → 成田、成田市區','飛機、電車','Hotel Welco Narita'],['1/1（五）','忍野八海、大石公園、山中湖','包車 8 小時','富士松園酒店'],['1/2（六）','纜車、遊覽船、淺間神社、返回上野','包車 10 小時','Villa Fontaine Ueno'],['1/3（日）','淺草、阿美橫町、上野購物','電車、步行','Villa Fontaine Ueno'],['1/4（一）','上野、成田機場、返回桃園','包車、飛機','—']];const body=rows.map((r,day)=>'<tr data-overview="'+day+'">'+r.map((v,i)=>'<td'+(i===0?'><button type="button" aria-label="查看第 '+(day+1)+' 天行程">':'>')+esc(v)+(i===0?'</button>':'')+'</td>').join('')+'</tr>').join('');const html='<div id="tripOverview" class="grid"><div class="card c8"><h2>五日行程總覽</h2><div class="tablewrap"><table><thead><tr><th>日期</th><th>主要行程</th><th>交通</th><th>住宿</th></tr></thead><tbody>'+body+'</tbody></table></div></div><div class="card c4 pink notice"><span class="small">FIXED TIME</span><h3>重要時間</h3><p><b>12/31</b> CI108　14:25</p><p><b>1/1</b> 包車　08:30–16:30</p><p><b>1/2</b> 包車　08:30–18:30</p><p><b>1/4</b> 機場包車　09:30</p><p><b>1/4</b> CI101　14:35</p></div></div>';document.querySelector('.home-lead').insertAdjacentHTML('afterend',html);
+  lakeOverview();
   document.querySelector('#tripOverview tbody').onclick=e=>{
     const row=e.target.closest('tr[data-overview]');
     if(!row)return;
@@ -3005,7 +3582,111 @@ function addTripOverview(){if(document.querySelector('#tripOverview'))return;con
   };
 }
 function addDayExtras(){if(state.selectedDay!==2)return;const grid=document.querySelector('#itineraryView>.grid');if(!grid||grid.querySelector('#day3Options'))return;grid.insertAdjacentHTML('beforeend','<div id="day3Options" class="card c12"><span class="small">FLEXIBLE DINNER PLANS</span><h2>Day 3 晚餐彈性備案 <span class="tag flex">依體力決定</span></h2><p class="small">不取代白天固定行程。A 為優先推薦；原方案 B（上野周邊）已刪除，因為隔天 1/3 就會去阿美橫町與上野。餐廳備案請看行程裡的「晚餐」推薦。</p><div class="grid"><div class="card c6 green"><span class="tag must">方案 A・優先推薦</span><h3>飯店附近用餐</h3><p><b>19:00–20:30</b><br>新御徒町、御徒町附近<br>步行為主｜日式料理、居酒屋、燒鳥</p><p class="small">長途車程後減少移動，讓長輩早點休息。</p></div><div class="card c6 blue"><span class="tag flex">方案 C</span><h3>東京車站＋丸之內燈飾</h3><p><b>視抵達及體力決定</b><br>從御徒町搭 JR 前往東京站（車上約 10 分鐘，估計）<br>丸之內仲通り燈飾 2026/11/12–2027/2/14，每天約 16:00–23:00</p><p class="small">行幸通り的燈飾已於 12/25 結束。<a target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=%E4%B8%B8%E3%81%AE%E5%86%85%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+2026+%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A">看照片</a>　<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A">看地圖</a></p></div></div></div>')}
-enhancePhraseCopy();addTripOverview();addDayExtras();mountTokyoPoster();new MutationObserver(enhancePhraseCopy).observe(document.querySelector('#phrases'),{childList:true});new MutationObserver(addDayExtras).observe(document.querySelector('#itineraryView'),{childList:true,subtree:true});
+function startWeather(){
+  document.querySelector('#weather .wx-foot').insertAdjacentHTML('beforebegin',lake.jump({date:lake.date}));
+  const card=document.getElementById('weather'),picker=card.querySelector('select');
+  const refresh=card.querySelector('button'),body=card.querySelector('.wx-body'),stamp=card.querySelector('.wx-time');
+  const cities={
+    tokyo:['東京・上野',35.714,139.777,'上野、淺草多靠步行，選雙好走的鞋，逛街時方便穿脫外套。'],
+    narita:['成田',35.7766,140.3149,'把外套放在隨身行李，出機場或等接駁車時方便取用。'],
+    yamanaka:['富士・山中湖',35.419,138.876,'湖畔風大時可縮短戶外停留，帶件防風外套。'],
+    kawaguchi:['富士・河口湖',35.506,138.77,'安排纜車或遊船前，先確認當天的營運公告。']
+  };
+  const places=['narita','yamanaka','kawaguchi','tokyo','narita'];
+  const date=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(new Date());
+  const destination=day=>places[state.days.findIndex(d=>d.date===day)]||'tokyo';
+  let day=date(),request=0,controller,lastTry=0;
+  for(const [key,[name]] of Object.entries(cities))picker.add(new Option(name,key));
+  picker.value=destination(day);
+  function kind(code){
+    if(code===0)return ['晴朗','sun'];
+    if(code<=2)return ['晴時多雲','part'];
+    if(code===3)return ['陰天','cloud'];
+    if(code<=48)return ['有霧','fog'];
+    if(code===56||code===57||code===66||code===67)return ['凍雨','ice'];
+    if(code>=95)return ['雷雨','thunder'];
+    if((code>=71&&code<=77)||code===85||code===86)return ['降雪','snow'];
+    return [code<60?'毛毛雨':code>=80?'陣雨':'下雨','rain'];
+  }
+  function picture(type,light){
+    const clear=type==='sun',sky=clear||type==='part';
+    const orb=light?`<path stroke="#ffd290" stroke-width="3.8" stroke-linecap="round" d="M0 -28v5 M0 23v5 M-28 0h5 M23 0h5 M-20 -20l4 4 M16 16l4 4 M-20 20l4 -4 M16 -16l4 -4"/><circle r="17.8" fill="url(#wxSun)"/>`:
+      '<path fill="#ffe1a6" d="M9 -20A22 22 0 1 0 21 9 21 21 0 0 1 9 -20"/><path fill="white" d="M14 -14l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>';
+    const extras={snow:'<path stroke="#d1faff" d="m23 54 6 6m-6 0 6-6m9 5 6 6m-6 0 6-6m9-5 6 6m-6 0 6-6"/>',
+      rain:'<path stroke="#7cd1ff" d="m29 54-4 7m17-7-6 12m18-12-4 7"/>',
+      fog:'<path stroke="#b4cbdd" d="M19 55h39M27 63h37"/>',thunder:'<path fill="#ffcf79" d="m38 43-7 14h8l-4 13 17-20H43l5-7Z"/>'};
+    return `<svg viewBox="0 0 80 72" class="wx-icon" aria-hidden="true"><defs><linearGradient id="wxSun" x2=".6" y2="1"><stop stop-color="#fff2b0"/><stop offset="1" stop-color="#ffac53"/></linearGradient><linearGradient id="wxCloud" x2=".25" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#90bddd"/></linearGradient></defs>
+    ${sky?`<g transform="translate(${clear?'40 36':'29 28'})">${orb}</g>`:''}
+    ${clear?'':'<path fill="url(#wxCloud)" d="M24 50a12 12 0 1 1 2-24 18 18 0 0 1 35 3 11 11 0 0 1-1 22Z"/>'}
+    <g stroke-width="3" stroke-linecap="round">${extras[type==='ice'?'rain':type]||''}</g></svg>`;
+  }
+  function advice(w,key){
+    const types=[kind(w.code)[1],kind(w.dayCode)[1]],tips=[];
+    if(types.includes('thunder'))tips.push('有雷雨預報，戶外行程可改到室內。');
+    else if(types.some(t=>['ice','snow'].includes(t)))tips.push('有雨雪，穿防滑防水鞋，轉乘多留時間。');
+    else if(types.includes('rain')||w.pop>=40)tips.push('帶折傘或輕便雨衣，準備室內備案。');
+    else if(types.includes('fog'))tips.push('有霧時視野有限，拍富士山可等霧散再出發。');
+    const cold=Math.min(w.lo,w.feels);
+    if(cold<=3)tips.push('早晚很冷，帶厚外套、圍巾和手套。');
+    else if(cold<12)tips.push('早晚偏涼，建議分層穿搭，帶保暖外套。');
+    else if(w.hi>=28)tips.push('白天偏熱，帶水和遮陽帽。');
+    else if(w.hi-w.lo>=8)tips.push('日夜溫差大，帶件方便穿脫的薄外套。');
+    if(w.windMax>=30)tips.push(key==='kawaguchi'?'風勢較強，出發前確認纜車和遊船是否營運。':'風勢較強，外出加件防風外套。');
+    if(tips.length<2)tips.push(cities[key][3]);
+    return tips.join('');
+  }
+  const valid=w=>w&&w.day===day&&/^\d\d:\d\d$/.test(w.time)&&[w.now,w.feels,w.wind,w.hi,w.lo,w.code,w.dayCode,w.windMax,w.saved].every(Number.isFinite)&&(w.pop===null||Number.isFinite(w.pop));
+  function render(w,key,offline=false){
+    const [name,type]=kind(w.code),round=Math.round;
+    body.innerHTML=`<div class="wx-main">${picture(type,w.light)}<strong>${round(w.now)}°<sup>C</sup></strong><div><b>${name}</b><span>體感 ${round(w.feels)}°C</span></div></div>
+    <div class="wx-stats"><div>今日低／高溫<b>${round(w.lo)}° / ${round(w.hi)}°</b></div><div>最高降雨機率<b>${w.pop===null?'—':round(w.pop)+'%'}</b></div><div>目前風速<b>${round(w.wind)} km/h</b></div></div>
+    <div class="wx-tip"><b>出門建議</b>${advice(w,key)}</div>`;
+    stamp.textContent=(offline?'離線快取 · ':'')+w.time+' JST';
+  }
+  function fallback(key){
+    body.innerHTML=`<div class="wx-unavailable"><b>暫時無法取得天氣</b><span>請確認網路連線，再點右上角重新整理。</span></div><div class="wx-tip"><b>行程提醒</b>${cities[key][3]}</div>`;
+    stamp.textContent='尚無今日資料';
+  }
+  async function update(force=false){
+    if(day!==date()){day=date();picker.value=destination(day);countdown()}
+    card.querySelector('[data-lake-jump]').hidden=picker.value!=='kawaguchi';
+    const key=picker.value,[,lat,lon]=cities[key],cacheKey='tokyo.weather.v1.'+key;
+    card.querySelector('.wx-day').textContent=day.slice(5).replace('-','/')+' 今日天氣';
+    const ticket=++request;
+    controller?.abort();
+    let cached;
+    try{cached=JSON.parse(localStorage.getItem(cacheKey))}catch{}
+    if(!valid(cached)||Date.now()-cached.saved>10800000||Date.now()<cached.saved)cached=null;
+    lastTry=Date.now();
+    if(cached)render(cached,key);
+    else{body.innerHTML='<div class="wx-unavailable">正在查詢當地天氣…</div>';stamp.textContent='日本時間'}
+    if(!force&&cached&&Date.now()-cached.saved<900000){refresh.disabled=false;return}
+    refresh.disabled=true;
+    const ctrl=controller=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),9000);
+    const params=new URLSearchParams({latitude:lat,longitude:lon,current:'temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m',daily:'temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code,wind_speed_10m_max',timezone:'Asia/Tokyo',forecast_days:'1'});
+    try{
+      const r=await fetch('https://api.open-meteo.com/v1/forecast?'+params,{signal:ctrl.signal,cache:'no-store'});
+      if(!r.ok)throw Error();
+      const {current:c,daily:d}=await r.json();
+      if(ticket!==request)return;
+      const w={day:d.time[0],time:c.time.slice(11,16),now:c.temperature_2m,feels:c.apparent_temperature,code:c.weather_code,dayCode:d.weather_code[0],light:c.is_day===1,wind:c.wind_speed_10m,windMax:d.wind_speed_10m_max[0],hi:d.temperature_2m_max[0],lo:d.temperature_2m_min[0],pop:d.precipitation_probability_max?.[0]??null,saved:Date.now()};
+      if(!valid(w)||c.time.slice(0,10)!==day)throw Error();
+      render(w,key);
+      try{localStorage.setItem(cacheKey,JSON.stringify(w))}catch{}
+    }catch{
+      if(ticket===request)cached?render(cached,key,true):fallback(key);
+    }finally{clearTimeout(timeout);if(ticket===request)refresh.disabled=false}
+  }
+  const auto=()=>{if(!document.hidden&&(date()!==day||Date.now()-lastTry>=900000))update()};
+  picker.onchange=()=>update();
+  refresh.onclick=()=>update(true);
+  window.addEventListener('online',()=>update(true));
+  document.addEventListener('visibilitychange',auto);
+  setInterval(auto,60000);
+  update();
+}
+
+enhancePhraseCopy();addTripOverview();addDayExtras();mountTokyoPoster();startWeather();new MutationObserver(enhancePhraseCopy).observe(document.querySelector('#phrases'),{childList:true});new MutationObserver(addDayExtras).observe(document.querySelector('#itineraryView'),{childList:true,subtree:true});
 })();
 </script>
 
