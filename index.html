@@ -1781,6 +1781,7 @@ html{background:var(--night)}
 #night #homeFx{background:#ffda9e;border-color:#ffda9e;color:#39260d}
 .home-links{display:flex;gap:2px;margin-top:10px}
 .home-links button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:66px;padding:5px 0;background:none;border:none;border-radius:12px;color:var(--lit);font:650 1rem/1.35 var(--v8-sans)}
+.home-links button:first-child{min-width:max-content}
 .home-links button:hover,.home-links button:active{background:#213f55}
 .home-links svg,.tokyo-actions svg,#fxBack svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .home-links svg{color:#a9dedf}
@@ -1916,6 +1917,7 @@ html:has(#fxDialog[open]){overflow:hidden}
       <button type="button" data-page="info" data-jump="hotelCards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19V6m20 13v-7a3 3 0 0 0-3-3h-7v7M2 16h20"/><circle cx="7" cy="11" r="2.5"/></svg>住宿</button>
       <button type="button" data-page="info" data-jump="transportCards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l2-5q.4-1 2-1h10q1.6 0 2 1l2 5M3 11h18v7H3zM5 18v2m14-2v2M6 14.5h2m8 0h2"/></svg>包車</button>
       <button type="button" class="admin-only" id="homeTodoProgress" data-page="checklist"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-todo"/></svg>待辦</button>
+      <button type="button" class="admin-only" data-page="budget"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-yen"/></svg>記帳</button>
     </div>
     <div id="homeProgress" hidden><span id="liveTeaser"></span><a class="btn" id="homeNextNav" target="_blank" rel="noopener" hidden>導航到下一站</a></div>
   </div>
