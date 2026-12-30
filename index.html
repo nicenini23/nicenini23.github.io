@@ -2302,6 +2302,11 @@ const lake=(()=>{
     </section>`;
   }
   function check(d){
+    if(d.date===cityDate)return '<p><a class="btn" href="Tokyo-0103.html">🛍️ 購物地圖（1/3）</a></p>'+breakfast();
+    return tips(d);
+  }
+  function breakfast(){
+    const d={date:cityDate};
     if(d.date===cityDate)return `<aside class="route-tip breakfast-options">
       <b>早餐備註｜當天再決定</b>
       可選飯店早餐、飯店附近的餐廳，或到 ${link('https://shop.dennys.jp/map/21798/',"Denny's 淺草雷門店")} 吃早餐。選雷門店請提早出門，09:00 前吃完並集合。
@@ -2311,6 +2316,8 @@ const lake=(()=>{
         <li>${link('https://shop.doutor.co.jp/doutor/spot/detail?code=1010144','DOUTOR 台東四丁目店')}<br>週日 07:30 起・三明治和咖啡，建議外帶。</li>
       </ul>年初營業時間以各店公告為準。</details>
     </aside>`;
+  }
+  function tips(d){
     const tips={
       '2026-12-31':['機場轉車別趕','若 19:45 才出關，距 19:52 只剩 7 分鐘。9 人帶行李建議抓 20:13 或下一班，先確認有停京成成田。','https://keisei.ekitan.com/search/timetable/station/254-41/d1','京成班表'],
       [parkDate]:['元旦包車到 16:30','出發前確認成田站附近的上車點。從忍野繞到河口湖北岸再回山中湖，'+(isMusic()?'若 14:15 後才能入館，建議直接回飯店。':'午餐若拖到 14:00，先問司機路況，再決定是否去公園。'),'https://www.naritasan.or.jp/lp_special/access/','成田山交通管制'],
