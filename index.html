@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#091420">
-<title>Tokyo Family Trip 2027｜東京家族旅行 V19</title>
+<title>Tokyo Family Trip 2027｜東京家族旅行 V20</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Huninn&family=Klee+One:wght@400;600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -1740,7 +1740,15 @@ html{background:var(--night)}
 .lake-top span{color:var(--sun);font:600 .86rem var(--digits)}
 #night #lakePlan p{margin:5px 0 11px;font-size:.86rem;line-height:1.65;color:#b6cddd}
 .lake-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.park-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.park-choices{grid-template-columns:repeat(3,minmax(0,1fr))}
+#night #lakePlan .park-choices button{padding:11px 4px;overflow-wrap:anywhere}
+#night #lakePlan .park-choices button b{display:block;padding-right:8px;font-size:.92rem}
+#night #lakePlan .park-choices button small{font-size:.77rem}
+#night #lakePlan .v20-meal{margin-top:14px;border-top:1px solid #46627a;padding-top:12px}
+#night #lakePlan .v20-meal summary{cursor:pointer;line-height:1.6;color:#ffdcab;font-weight:700}
+#night #lakePlan .v20-meal p{margin:9px 0}
+#lakePlan .v20-meal a{overflow-wrap:anywhere}
+@media(max-width:440px){#night #lakePlan .park-choices{grid-template-columns:1fr 1fr}#lakePlan .park-choices button:first-child{grid-column:1/-1}}
 #night .park-early{display:flex;align-items:center;gap:9px;color:#d0e6f5;font-size:.85rem;line-height:1.6;min-height:44px;margin-top:7px;cursor:pointer}
 #night .park-early input{margin:0;width:19px;height:19px;flex:none;accent-color:var(--ice)}
 .park-early+.lake-summary{margin-top:4px}
@@ -2173,6 +2181,13 @@ const lake=(()=>{
         <button type="button" data-city="direct" aria-pressed="${direct()}"><b>直達新宿</b><small>澀谷多休息一會</small></button>
       </div>
       <div class="lake-summary">${tower()?'計程車：東京車站到鐵塔、鐵塔到麻布台':'上午搭電車，不必叫車'}${direct()?'。':'；神南到原宿搭計程車。'}<br>每車安排熟悉路線的家人陪同，抵達後等齊再走。</div>
+      <details class="v20-meal" open><summary>18:30　新宿三丁目・壽喜燒</summary>
+      <p><b>首選　MO-MO-PARADISE 新宿明治通店</b><br>18:10 在紀伊國屋新宿本店一樓入口集合，沿東口商圈走到伊勢丹對面的 Rainbow Village 7F（新宿三丁目 E4）。</p>
+      <p>100 分鐘吃到飽，可選壽喜燒或涮涮鍋。MOMO 套餐每位成人含稅 ¥4,950，9 位成人約 ¥44,550。想吃日本國產牛可選 ¥6,380 套餐。</p>
+      <p>店家公告休至 1/2。1/3 尚未訂位，僅訂座上限 7 人，9 人請選套餐或致電確認相鄰桌。</p>
+      <div class="lake-links"><a rel="noopener" target="_blank" href="https://www.tablecheck.com/ja/shops/nabezo-shinjukumeiji/reserve">查套餐與空位 ↗</a><a rel="noopener" target="_blank" href="tel:+815018071695">050-1807-1695 ↗</a><a rel="noopener" target="_blank" href="https://www.google.com/maps/search/?api=1&query=MO-MO-PARADISE%20%E6%96%B0%E5%AE%BF%E6%98%8E%E6%B2%BB%E9%80%9A%E3%82%8A%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-5-4">餐廳定位 ↗</a></div>
+      <p><b>備選　木曽路 新宿三丁目店</b><br>新宿 3-17-5，靠近紀伊國屋。想坐桌椅包廂、慢慢吃和食或涮涮鍋可選這間。年初加收 10% 服務費，請先問正月菜單、包廂低消與 9 人座位。</p>
+      <div class="lake-links"><a rel="noopener" target="_blank" href="https://navi.kisoji.co.jp/shop/K226">木曽路店舖與預約 ↗</a><a rel="noopener" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E6%9B%BD%E8%B7%AF%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%96%B0%E5%AE%BF3-17-5">備選定位 ↗</a></div></details>
     </section>`;
   }
   const entry=(id,time,title,tag='')=>({id:'kw-'+id,time,title,tag,temporary:true});
@@ -2180,7 +2195,18 @@ const lake=(()=>{
     if(d?.date===cityDate)return cityDay(d);
     if(d?.date===parkDate)return parkDay(d);
     const m=mode();
-    if(d?.date!==date||m==='normal')return d;
+    if(d?.date!==date)return d;
+    if(!kawaguchi()){
+      const events=d.events.flatMap(e=>{
+        if(/^(午餐地點 → 河口淺間神社|前往河口淺間神社|河口淺間神社｜)/.test(e.title))return [];
+        if(/^河口湖 → 東京上野/.test(e.title))return {...e,projected:true,time:'12:25–16:35',title:'河口湖 → 東京上野｜預留 4 小時 10 分鐘含休息，實際抵達看年節車流。'};
+        if(/^抵達上野、飯店 Check-in/.test(e.title))return {...e,projected:true,time:'16:35–18:30',title:'抵達上野、飯店 Check-in｜先卸行李、休息。若可能遲到，請提早聯絡房家。'};
+        if(/^午餐｜/.test(e.title)&&e.title.includes('候補船'))return {...e,projected:true,title:'午餐｜在船津一帶用餐，含車程與候位。若搭 11:30 的船或排隊太久就改外帶，12:25 回東京。'};
+        return e;
+      });
+      d={...d,events,theme:'山中湖 → 河口湖纜車 → 天晴號 → 上野房家'};
+    }else d={...d,theme:'山中湖 → 纜車、遊船 → 河口淺間神社 → 上野房家'};
+    if(m==='normal')return d;
     const useCenter=m!=='boat',keepBoat=m==='rope',inside=warm(m);
     const from=keepBoat?'10:05':'10:50';
     const events=d.events.flatMap(e=>{
@@ -2193,7 +2219,7 @@ const lake=(()=>{
           return entry('heritage','09:15–10:50',whc.name+'｜南館免費看富士山光影模型，留在室內慢慢逛。10:50 請司機到可上車處接人。');
         if(/^(纜車山麓站 → 天晴遊覽船碼頭|纜車 → 遊覽船碼頭)/.test(e.title))
           return entry('warm-lunch','10:50–11:25','集合上車 → 午餐地點｜由一人先確認座位，其餘人在車內或室內等。若需在戶外排隊，換一家。');
-        if(/^午餐｜/.test(e.title)&&e.title.includes('候補船'))
+        if(/^午餐｜/.test(e.title)&&(e.title.includes('候補船')||e.title.includes('改外帶')))
           return entry('lunch',e.time,'午餐｜推薦步成河口湖店的熱湯餺飥麵。先確認 9 人候位時間，詢問能否分桌。');
         if(/^(午餐地點 → 河口淺間神社|前往河口淺間神社|河口淺間神社｜)/.test(e.title))return [];
         if(/^河口湖 → 東京上野/.test(e.title))
@@ -2212,11 +2238,11 @@ const lake=(()=>{
       }
       if(/^天晴河口湖遊覽船/.test(e.title)&&!keepBoat)
         return m==='boat'?entry('pickup','10:55–11:25','山麓站附近集合 → 午餐地點｜請司機確認上車點，不必到碼頭。'):[];
-      if(/^午餐｜/.test(e.title)&&!keepBoat&&e.title.includes('候補船'))
-        return {...e,title:e.title.split('。若搭候補船')[0]+'。若遇久候，改外帶或跳過神社。',temporary:true};
+      if(/^午餐｜/.test(e.title)&&!keepBoat&&(e.title.includes('候補船')||e.title.includes('改外帶')))
+        return {...e,title:e.title.split('。若搭')[0]+'。若遇久候，改外帶或提早返程。',temporary:true};
       return e;
     });
-    return {...d,events,theme:options[m][1]+(inside?' → 直返上野':' → 河口淺間神社（彈性）→ 上野')};
+    return {...d,events,theme:options[m][1]+(kawaguchi()?' → 河口淺間神社 → 上野房家':' → 直返上野房家')};
   }
   function view(){
     const data=read();
@@ -2236,6 +2262,12 @@ const lake=(()=>{
       <p>08:30 出發前查公告。怕冷可直接選避寒行程。</p>
       <div class="lake-choices" role="group" aria-label="河口湖上午行程">${Object.entries(options).map(([k,[name,short]])=>`<button type="button" aria-pressed="${k===selected}" data-lake="${k}"><b>${name}</b><small>${short}</small></button>`).join('')}</div>
       <div class="lake-summary">${options[selected][2]}</div>
+      ${warm(selected)?'':'<label class="park-early"><input type="checkbox" data-kawaguchi '+(kawaguchi()?'checked':'')+'>加停河口淺間神社（與新倉不同，回程晚 55 分鐘）</label>'}
+      <p>${kawaguchi()?'12:50 參拜，13:20 出發。若司機預估 18:00 後才到飯店，取消加停。':'午餐後 12:25 直返上野，預計 16:35 抵達。'} 18:30 從飯店出發。</p>
+      <details class="v20-meal" open><summary>19:00　房家燒肉・上野六丁目 1 號店</summary>
+      <p>9 人改訂待確認。原紀錄為 1/3 18:45，請向店家確認改到 1/2 19:00，並核對原訂位。<br>小湊ビル 1–2F · 上野 6-6-6</p>
+      <div class="lake-links"><a rel="noopener" target="_blank" href="https://www.bou-ya.com/yoyaku">房家訂位 ↗</a><a rel="noopener" target="_blank" href="tel:+815031017347">050-3101-7347 ↗</a><a rel="noopener" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E8%82%89%20%E6%88%BF%E5%AE%B6%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E9%A4%A8%20%E4%B8%8A%E9%87%8E%E5%85%AD%E4%B8%81%E7%9B%AE1%E5%8F%B7%E5%BA%97%20%E4%B8%8A%E9%87%8E6-6-6">餐廳導航 ↗</a></div>
+      <p lang="ja">1月3日18時45分の9名の予約を、1月2日19時に変更できますか？</p></details>
       ${warm(selected)?`<p>${selected==='gem'?'1/2 正常開館。8 人起成人 ¥500、中小學生 ¥250。若 9 人皆為成人，合計 ¥4,500。':'南館免費，冬季通常 09:00 開門。'} 提早到先在車內等。</p>
       <div class="lake-links">${selected==='gem'?link(holiday,'元旦連假公告'):link('https://www.fujisan-whc.jp/guide/south.html','南館展覽')}${link(funari,'步成年初營業')}</div>`:
       `<div class="lake-links">${link(ropeUrl,'纜車公告')}${link('https://www.fujigokokisen.jp/','遊船公告')}${link(boatUrl,'冬季船班')}</div>`}
@@ -2245,22 +2277,41 @@ const lake=(()=>{
       <p>纜車可能因積雪或結冰延後開放。若已在山上，請依站方安排下山。若在山麓等不到恢復，可原地休息，10:45 到碼頭。遊船若臨時取消，請司機改接往午餐。</p>
       <p>天晴號冬季表列 11:00、11:30，航程約 20 分鐘。11:30 只適用仍有開航且來得及回程時。遊船電話 <a href="tel:+81555720029">0555-72-0029</a>。</p>
       <p>遺產中心冬季通常 09:00 開館，南北館免費。若臨時休館，留在可避風的室內休息，視船班直往碼頭或提早午餐。餅乾店通常 10:00 開門，年初營業以現場為準。</p>
-      <p>KKday 套票若已購買，先向現場確認能否分開使用，保留停駛公告和票券，依訂單條款洽客服。切換行程不會更動公帳。</p>
+      <p>若搭 11:30 候補船，請縮短午餐或外帶，先確認路況再出發。包車 18:30 結束。</p>
       <p>各段時間含集合緩衝，依路況調整。11:25 午餐，最晚 13:20 回東京，18:30 包車結束。若司機預估會晚到，略過神社，午餐後直接回上野。</p>
       </details>`}
     </section>`;
   }
   function jump(d){
     if(d.date===cityDate)return '<button type="button" class="lake-jump" data-city-jump>切換路線 · '+(tower()?'含東京鐵塔・':'')+(direct()?'直達新宿':'逛原宿')+' <span>›</span></button>';
-    if(d.date===parkDate)return '<button type="button" class="lake-jump" data-park-jump>大石公園備案 · '+(isMusic()?'音樂與森林美術館':'大石公園')+' <span>›</span></button>';
+    if(d.date===parkDate)return '<button type="button" class="lake-jump" data-park-jump>下午景點 · '+parkName()+' <span>›</span></button>';
     return d.date===date?`<button type="button" class="lake-jump" data-lake-jump>河口湖備案 · ${options[mode()][0]} <span>›</span></button>`:'';
   }
   const parkDate='2027-01-01',musicOpen='https://kawaguchikomusicforest.jp/news/20261224-20270104/';
   const oshinoOpen='https://oshino-navi.com/archives/news/忍野八海周辺店舗　年末年始営業案内';
   const music={name:'河口湖音樂與森林美術館',jp:'河口湖 音楽と森の美術館',address:'山梨県南都留郡富士河口湖町河口3077-20',lat:35.52238,lng:138.76869,prec:'approx',intro:'元旦 10:00–17:30 開館。優先看音樂盒、自動演奏樂器，展館之間需短暫走過戶外。15:00 集合，最晚 15:10 發車回山中湖。',site:'https://kawaguchikomusicforest.jp/price/'};
   const isMusic=()=>read().parkMode==='music';
+  const isShrine=()=>!['oishi','music'].includes(read().parkMode);
+  const parkName=()=>isShrine()?'新倉富士淺間神社':isMusic()?'音樂與森林美術館':'大石公園';
+  const kawaguchi=()=>!warm(mode())&&read().kawaguchi===true;
+  const arakura={name:'新倉富士淺間神社',jp:'新倉富士浅間神社',address:'山梨県富士吉田市浅間2-4-1',lat:35.50038,lng:138.80015,prec:'approx',intro:'先在神社參拜，視體力再上五重塔展望台。14:50 回到約定上車處。若搭小巴，請在下吉田站上下車。'};
+  function shrineDay(d){
+    const events=d.events.flatMap(e=>{
+      const stop=(time,title,tag='')=>({...e,time,title,tag,projected:true});
+      if(/^忍野八海｜/.test(e.title))return stop('11:30–12:10','忍野八海｜先看主要湧泉，略過榛之木林民俗資料館，留時間給新倉。','must');
+      if(/^榛(之|の)木林/.test(e.title))return [];
+      if(/^午餐｜忍野八海/.test(e.title))return stop('12:10–13:00','午餐｜在忍野八海附近用餐。先問 9 人候位時間，可分桌。');
+      if(/^忍野八海 → (河口湖)?大石公園/.test(e.title))return stop('13:00–13:35','忍野八海 → 下吉田｜預留 35 分鐘含停車。與司機確認上車處，先拍照記下位置。');
+      if(/^河口湖大石公園/.test(e.title))return stop('13:35–14:50','新倉富士淺間神社｜先參拜，再看體力與路況決定是否登高。全程含往返步行。14:50 回到上車處。','must');
+      if(/^大石公園 → 富士松園/.test(e.title))return stop('14:50–15:40','下吉田 → 富士松園酒店｜預留 50 分鐘回山中湖。若司機預估塞車，提早集合。');
+      if(/^抵達飯店、Check-in/.test(e.title))return stop('15:40–16:30','抵達飯店、Check-in｜清點行李，預留 50 分鐘緩衝。');
+      return e;
+    });
+    return {...d,events,theme:'成田 → 忍野八海 → 新倉富士淺間神社 → 山中湖',notes:'午餐後直往下吉田，不繞河口湖北岸。若 14:00 後才抵達，只參拜、不登塔。請司機按路況確認回程時間，16:30 包車結束。'};
+  }
   const early=()=>isMusic()&&read().parkEarly===true;
   function parkDay(d){
+    if(isShrine())return shrineDay(d);
     if(!isMusic())return d;
     const long=early(),start=long?'13:40':'14:10';
     const events=d.events.flatMap(e=>{
@@ -2284,18 +2335,24 @@ const lake=(()=>{
     const active=isMusic(),long=early();
     const dest='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(music.jp+' '+music.address)+'&travelmode=driving';
     return `<section id="lakePlan" aria-labelledby="lakeTitle">
-      <div class="lake-top"><h3 id="lakeTitle">大石公園備案</h3><span>1/1</span></div>
-      <p>兩站都在河口湖北岸，擇一就好。風大怕冷時，改看音樂盒與自動演奏樂器。</p>
+      <div class="lake-top"><h3 id="lakeTitle">忍野八海之後去哪裡？</h3><span>1/1</span></div>
+      <p>下午選一站。想看富士山與五重塔就選新倉，風大怕冷可改去美術館。</p>
       <div class="lake-choices park-choices" role="group" aria-label="元旦下午景點">
-        <button type="button" data-park="oishi" aria-pressed="${!active}"><b>大石公園</b><small>湖畔拍照 · 40 分</small></button>
+        <button type="button" data-park="shrine" aria-pressed="${isShrine()}"><b>新倉淺間神社</b><small>參拜優先 · 75 分</small></button>
+        <button type="button" data-park="oishi" aria-pressed="${!active&&!isShrine()}"><b>大石公園</b><small>湖畔拍照 · 40 分</small></button>
         <button type="button" data-park="music" aria-pressed="${active}"><b>音樂與森林</b><small>美術館 · ${long?80:50} 分</small></button>
       </div>
-      ${active?`<label class="park-early"><input type="checkbox" data-early ${long?'checked':''}>略過民俗資料館，提早午餐，多逛 30 分鐘</label>
+      ${isShrine()?`
+      <div class="lake-summary">12:10 提早午餐 → 13:00 出發 → 13:35 新倉<br>14:50 集合回山中湖，預計 15:40 抵達飯店。</div>
+      <div class="lake-place"><b>新倉富士淺間神社</b><span>新倉富士浅間神社 · 富士吉田市浅間 2-4-1</span>
+      <p>先參拜，想拍富士山與五重塔再上展望台。從山腳到展望台有 398 階，遇結冰、人多或腳力不足就留在神社附近。這 75 分鐘包含來回步行與集合。</p>
+      <p>普通車請用指定停車場。若包車是小巴或巴士，請在下吉田站圓環上下車，預留步行時間。</p>
+      <div class="lake-links"><a rel="noopener" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%80%89%E5%AF%8C%E5%A3%AB%E6%B5%85%E9%96%93%E7%A5%9E%E7%A4%BE%20%E5%B1%B1%E6%A2%A8%E7%9C%8C%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0%E5%B8%82%E6%B5%85%E9%96%932-4-1">神社定位 ↗</a><a rel="noopener" target="_blank" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%90%89%E7%94%B0%E9%A7%85%20%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0%E5%B8%82">下吉田站 ↗</a><a rel="noopener" target="_blank" href="https://www.fujiyoshida.net/feature/index.php?p=hatsumoude">元旦參拜 ↗</a><a rel="noopener" target="_blank" href="https://www.fujiyoshida.net/spot/index.php?p=12">展望台 ↗</a><a rel="noopener" target="_blank" href="https://www.city.fujiyoshida.yamanashi.jp/page/13101.html">停車規定 ↗</a></div></div>`:active?`<label class="park-early"><input type="checkbox" data-early ${long?'checked':''}>略過民俗資料館，提早午餐，多逛 30 分鐘</label>
       <div class="lake-summary">${long?'12:10':'12:45'} 午餐 → ${long?'13:40':'14:10'} 入館 → 15:00 集合<br>最晚 15:10 發車，預計 16:00 抵達富士松園。</div>`:
       `<div class="lake-summary">14:10 到公園，14:50 回山中湖。風大時可縮短拍照時間，或在午餐前切換美術館。</div>`}
-      <div class="lake-place"><b>${music.name}</b><span>${music.jp}</span>
+      ${isShrine()?'':`<div class="lake-place"><b>${music.name}</b><span>${music.jp}</span>
       <p>元旦 10:00–17:30 開館。展館之間有戶外步道，建議集中參觀一館。成人 ¥2,300，若 9 位都是成人共 ¥20,700。切換行程不會扣款。</p>
-      <div class="lake-links">${link(musicOpen,'開館公告')}${link(music.site,'票價')}${link(dest,'美術館導航')}</div></div>
+      <div class="lake-links">${link(musicOpen,'開館公告')}${link(music.site,'票價')}${link(dest,'美術館導航')}</div></div>`}
       <details><summary>忍野八海午餐與元旦營業資訊</summary>
       <p>はんのき食堂與民俗資料館預計元旦營業，建議先打 <a href="tel:+81555842587">0555-84-2587</a> 詢問 9 人候位時間。びわ、天祥庵和小作元旦休息。</p>
       <div class="lake-links">${link(oshinoOpen,'忍野村公告')}${link('https://hannoki.com/restaurant.html','食堂菜單')}${link('https://www.kosaku.co.jp/archives/15','小作')}${link('https://xn--rssy2ku9z.com/','天祥庵')}</div></details>
@@ -2320,15 +2377,15 @@ const lake=(()=>{
   function tips(d){
     const tips={
       '2026-12-31':['機場轉車別趕','若 19:45 才出關，距 19:52 只剩 7 分鐘。9 人帶行李建議抓 20:13 或下一班，先確認有停京成成田。','https://keisei.ekitan.com/search/timetable/station/254-41/d1','京成班表'],
-      [parkDate]:['元旦包車到 16:30','出發前確認成田站附近的上車點。從忍野繞到河口湖北岸再回山中湖，'+(isMusic()?'若 14:15 後才能入館，建議直接回飯店。':'午餐若拖到 14:00，先問司機路況，再決定是否去公園。'),'https://www.naritasan.or.jp/lp_special/access/','成田山交通管制'],
-      [date]:['回東京提防塞車','中央道往東京方向，小佛隧道附近 14:00 預估可能回堵 30 公里。'+(warm(mode())?'12:25 午餐後直返上野，途中安排休息。':(['rope','normal'].includes(mode())?'11:25 先集合移動，午餐時間含車程。':'')+'路況吃緊就略過神社，午餐後直接返東京。'),'https://www.c-nexco.co.jp/corporate/pressroom/news_release/6725.html','高速公路預測'],
+      [parkDate]:isShrine()?['元旦包車到 16:30','新倉與明天的河口淺間神社是不同地點。今天先參拜，14:50 前回到上車處。','https://www.arakurafujisengen.com/blank-2','神社交通']:['元旦包車到 16:30','出發前確認成田站附近的上車點。從忍野繞到河口湖北岸再回山中湖，'+(isMusic()?'若 14:15 後才能入館，建議直接回飯店。':'午餐若拖到 14:00，先問司機路況，再決定是否去公園。'),'https://www.naritasan.or.jp/lp_special/access/','成田山交通管制'],
+      [date]:['回東京提防塞車',(kawaguchi()?'13:20 離開神社，若塞車就取消加停。':'12:25 直接返上野。')+'1/2 是年節回程尖峰，請司機留意路況。19:00 房家改訂待確認。','https://www.c-nexco.co.jp/corporate/pressroom/news_release/6725.html','高速公路預測'],
       '2027-01-04':['機場時間充裕','天冷可省略散步，09:15 帶行李到大廳，09:30 出發。若 11:00 到成田 T2，距起飛還有 3 小時 35 分，先辦托運再安排午餐。','https://www.narita-airport.jp/en/flight/airline-search/cal/','華航報到位置']
     };
     const row=tips[d.date];
     return row?`<aside class="route-tip"><b>${row[0]}</b>${row[1]} ${link(row[2],row[3])}</aside>`:'';
   }
 
-  return {cityDate,direct,tower,parkDate,music,check,isMusic,early,musicOpen,oshinoOpen,date,whc,cookie,gem,options,mode,project,view,panel,jump,warm,stop,holiday,funari,bind:getData=>{read=getData}};
+  return {cityDate,direct,tower,parkDate,isShrine,parkName,arakura,kawaguchi,music,check,isMusic,early,musicOpen,oshinoOpen,date,whc,cookie,gem,options,mode,project,view,panel,jump,warm,stop,holiday,funari,bind:getData=>{read=getData}};
 })();
 
 </script>
@@ -2363,6 +2420,7 @@ const trip=lake.view;
 
 /* ---------- 景點資料庫（公開資訊；座標 verified＝取自公開地圖連結，approx＝約略位置） ---------- */
 const PLACES={
+ arakura:lake.arakura,
  music:lake.music,heritage:lake.whc,cookie:lake.cookie,gem:lake.gem,
  narita_t2:{name:'成田國際機場 第二航廈',jp:'成田国際空港 第2ターミナル',address:'千葉県成田市古込1-1',lat:35.7647,lng:140.3864,prec:'approx',intro:'去程抵達、回程出境的機場航廈。'},
  welco:{name:'Hotel Welco Narita',jp:'ホテルウェルコ成田',address:'千葉県成田市花崎町818-1',lat:35.776609,lng:140.314892,prec:'verified',intro:'DAY 1 住宿，位於成田市區，抵達機場後搭電車前往入住。'},
@@ -2381,8 +2439,9 @@ const PLACES={
   harbsHikarie:{name:'HARBS 澀谷 Hikarie 店',jp:'ハーブス 渋谷ヒカリエ シンクス店',address:'東京都渋谷区渋谷2-21-1 渋谷ヒカリエ ShinQs 4F',lat:35.659, lng:139.7037,prec:'approx',intro:'4 樓下午茶，一起休息。若久候就換同棟咖啡店，再看體力決定是否去原宿。'},
   freaks:{name:'FREAK’S STORE 澀谷店',jp:"FREAK'S STORE 渋谷店",address:'東京都渋谷区神南1-13-1',lat:35.66286,lng:139.70029,prec:'approx',intro:'從澀谷 Hikarie 步行到神南。下一段搭車前，先約定同一個可停靠的下車點。'},
   harajuku:{name:'原宿・竹下通入口',jp:'原宿駅 竹下口',query:'原宿駅 竹下口 東京都渋谷区',address:'東京都渋谷区神宮前1丁目',lat:35.6716,lng:139.703,prec:'approx',intro:'請司機在原宿站附近可停靠處下車。竹下通有車輛管制，只在入口拍照，再搭 JR 到新宿。'},
-  shinjukuWest:{name:'新宿・新宿西口站 E01',jp:'都営大江戸線 新宿西口駅',address:'東京都新宿区西新宿1-3-17',lat:35.6931,lng:139.6995,prec:'approx',intro:'17:45 在新宿西口站 E01 剪票口前集合。注意與新宿站 E27 不同。'},
-  yakiniku:{name:'一頭牛燒肉 房家・上野六丁目1號店',jp:'焼肉 房家ホルモン館 上野六丁目1号店',address:'東京都台東区上野6-6-6 小湊ビル 1F・2F',lat:35.708847,lng:139.776062,prec:'approx',intro:'預計 18:20–18:30 抵達，18:45 已訂位。請認明上野六丁目 1 號店。'},
+  shinjukuEast:{name:'新宿東口・紀伊國屋書店',jp:'紀伊國屋書店 新宿本店',address:'東京都新宿区新宿3-17-7',lat:35.692301,lng:139.703065,prec:'approx',intro:'18:10 一樓入口集合，往伊勢丹方向走。'},
+  momo:{name:'新宿壽喜燒・MO-MO-PARADISE',jp:'MO-MO-PARADISE 新宿明治通り店',address:'東京都新宿区新宿3-5-4 レインボービレッジビル 7F',lat:35.691313,lng:139.705473,prec:'approx',intro:'18:30 推薦，9 人尚未訂位。選壽喜燒或涮涮鍋，預留 100 分鐘。'},
+  yakiniku:{name:'一頭牛燒肉 房家・上野六丁目1號店',jp:'焼肉 房家ホルモン館 上野六丁目1号店',address:'東京都台東区上野6-6-6 小湊ビル 1F・2F',lat:35.708847,lng:139.776062,prec:'approx',intro:'1/2 19:00，9 人改訂待確認。認明上野六丁目 1 號店，預計 18:50 抵達。'},
  ueno_park:{name:'上野公園',jp:'上野恩賜公園',address:'東京都台東区上野公園',lat:35.7154,lng:139.7745,prec:'approx',intro:'都會中的大型公園，園內有博物館與動物園，可自由散步。'}
 };
 /* 行程事件 → 景點：[日期, 行程標題比對, 景點, 抵達此站的交通(drive/walk/transit)]，order 由行程順序決定 */
@@ -2395,6 +2454,7 @@ const RULES=[
  ['2027-01-01',/^榛之木林|^榛の木林/,'hannoki','walk'],
  ['2027-01-01',/^午餐/,'lunch',null],
  [lake.parkDate,/^河口湖音樂與森林美術館/,'music','drive'],
+ [lake.parkDate,/^新倉富士淺間神社/,'arakura','drive'],
  ['2027-01-01',/^河口湖大石公園/,'oishi','drive'],
  ['2027-01-01',/^抵達飯店/,'fuji_matsuen','drive'],
  ['2027-01-02',/^飯店早餐/,'fuji_matsuen',null],
@@ -2406,7 +2466,8 @@ const RULES=[
  ['2027-01-02',/^午餐/,'lunch',null],
  ['2027-01-02',/^河口淺間神社/,'asama','drive'],
  ['2027-01-02',/^抵達上野/,'villa','drive'],
- ['2027-01-02',/^晚餐/,'dinner','walk','villa'],
+ ['2027-01-02',/^晚餐｜房家/,'yakiniku','walk','villa'],
+ ['2027-01-02',/^晚餐後回飯店/,'villa','walk',null,'return'],
  ['2027-01-03',/^飯店出發/,'villa',null,null,'departure'],
  ['2027-01-03',/^淺草雷門/,'kaminarimon','transit'],
  ['2027-01-03',/^東京車站/,'tokyoStation','transit'],
@@ -2415,9 +2476,9 @@ const RULES=[
  ['2027-01-03',/^HARBS/i,'harbsHikarie','transit'],
  ['2027-01-03',/^FREAK/i,'freaks','walk'],
  ['2027-01-03',/^原宿/,'harajuku','taxi'],
- ['2027-01-03',/^新宿逛街/,'shinjukuWest','transit'],
- ['2027-01-03',/燒肉房家一頭牛/,'yakiniku','transit'],
- ['2027-01-03',/^晚餐後回飯店/,'villa','walk'],
+ ['2027-01-03',/^新宿逛街/,'shinjukuEast','transit'],
+ ['2027-01-03',/^新宿晚餐/,'momo','walk'],
+ ['2027-01-03',/^晚餐後回飯店/,'villa','transit',null,'return'],
  ['2027-01-04',/^飯店早餐/,'villa',null],
  ['2027-01-04',/^航空公司報到/,'narita_t2','drive','villa']
 ];
@@ -2584,8 +2645,8 @@ const day4Transit = {
   kaminarimon:'飯店步行到新御徒町 A2，搭筑波快線 TX02 → TX03 一站，從淺草站步行到雷門。',
   tokyoStation:'銀座線淺草 G19 → 神田 G13，轉 JR 山手線往東京方向一站。',
   get harbsHikarie(){return (lake.tower()?'六本木一丁目 N05 → 溜池山王 N06，轉銀座線 G06':'東京 M17 → 赤坂見附 M13，轉銀座線 G05')+' → 澀谷 G01，依 Hikarie 指標前往 4 樓。'},
-  get shinjukuWest(){return (lake.direct()?'從澀谷':'從原宿')+'搭 JR 山手線到新宿，往西口走。17:45 前到都營大江戶線新宿西口站 E01。'},
-  yakiniku:'新宿西口 E01 搭大江戶線往飯田橋、兩國方向，17:56 發車，約 18:13 到上野御徒町 E09。步行至房家，18:45 訂位。'
+  get shinjukuEast(){return (lake.direct()?'從澀谷':'從原宿')+'搭 JR 山手線到新宿，往東口走。18:10 在紀伊國屋新宿本店一樓入口集合。'},
+  villa:'新宿三丁目搭都營新宿線，在森下轉大江戶線往兩國方向，至新御徒町 A2 出口。'
 };
 function legDirectionUrl(leg){
   const origin = leg.from && queryOf(leg.from.place);
@@ -2903,7 +2964,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 (()=>{'use strict';
 /* 餐點推薦：依當天路線挑店，可「選這間」→ 行程、今日旅行模式與地圖站點會自動帶入；附 Google 地圖導航與路線。
    營業時間來自網路整理資料，非各店官方公告；年始（12/31–1/3）請先電話或 Google 地圖確認。 */
-const P={oshino:[35.460458,138.832299],music:[lake.music.lat,lake.music.lng],gem:[lake.gem.lat,lake.gem.lng],heritage:[lake.whc.lat,lake.whc.lng],cookie:[lake.cookie.lat,lake.cookie.lng],welco:[35.776609,140.314892],hannoki:[35.459531,138.829635],oishi:[35.523766,138.746947],cruise:[35.503752,138.770524],asama:[35.530964,138.775033],villa:[35.705338,139.781925],ameyoko:[35.709474,139.774682],shop:[35.7138,139.7774],yaki:[35.708847,139.776062],narita:[35.7647,140.3864]};
+const P={arakura:[lake.arakura.lat,lake.arakura.lng],oshino:[35.460458,138.832299],music:[lake.music.lat,lake.music.lng],gem:[lake.gem.lat,lake.gem.lng],heritage:[lake.whc.lat,lake.whc.lng],cookie:[lake.cookie.lat,lake.cookie.lng],welco:[35.776609,140.314892],hannoki:[35.459531,138.829635],oishi:[35.523766,138.746947],cruise:[35.503752,138.770524],asama:[35.530964,138.775033],villa:[35.705338,139.781925],ameyoko:[35.709474,139.774682],shop:[35.7138,139.7774],yaki:[35.708847,139.776062],narita:[35.7647,140.3864]};
 const MEALS=[
  {id:'d0dinner',day:0,re:/晚餐/,spot:'dinner:2026-12-31',mode:'walking',from:'welco',to:'welco',nameF:'從 Hotel Welco',nameT:'回飯店',title:'晚餐推薦｜京成成田站前（飯店步行 1–3 分鐘）',lead:'21:00 才用餐，且是跨年夜；建議直接在飯店一帶解決，不再移動。',items:[
   {n:'個室海鮮居酒屋 まっすぐ',t:'海鮮・和食',a:'成田站前（步行約 30 秒）',d:'成田站步行約 30 秒，主打當季海鮮與地酒，有包廂，適合 9 人。',q:'まっすぐ 成田駅前 個室海鮮居酒屋'},
@@ -2921,20 +2982,20 @@ const MEALS=[
   {n:'ほうとう蔵 歩成 河口湖店',t:'ほうとう',a:'山梨県南都留郡富士河口湖町船津6931',d:'船津，11:00–21:00（最後點餐 20:30），營業時間長，遇延誤也能吃到。',q:'ほうとう蔵 歩成 河口湖店'},
   {n:'海鮮ほうとう專門店 ほうとう研究所',t:'海鮮ほうとう',a:'山梨県南都留郡富士河口湖町河口2746-1',d:'河口湖畔、河口地區，離下一站河口淺間神社很近。11:00–19:00，全年無休。',q:'ほうとう研究所 河口湖'}],
   tip:'吃完要趕回東京，用餐控制在 60 分鐘內。ほうとう（味噌煮烏龍）份量大，可 2–3 人分一鍋；不吃味噌的人可點定食或烏龍麵。營業時間為網路資料，年始請再確認。'},
- {id:'d2dinner',group:'d2dinner',day:2,re:/^晚餐$/,spot:'dinner:2027-01-02',mode:'walking',from:'villa',to:'villa',nameF:'從飯店',nameT:'回飯店',title:'方案 A 晚餐推薦｜飯店附近（御徒町站周邊）',lead:'約 18:30 進飯店、19:00 出門；以下都在御徒町站一帶，離飯店步行約 10 分鐘左右（距離為估計，請以地圖為準）。資料來自 2026 年整理頁，營業時間未列出。',items:[
+ {id:'v20DinnerBackup',noPick:true,day:2,re:/^晚餐$/,spot:'dinner:2027-01-02',mode:'walking',from:'villa',to:'villa',nameF:'從飯店',nameT:'回飯店',title:'房家若客滿｜附近餐廳備案｜飯店附近（御徒町站周邊）',lead:'先確認候位時間。以下都在御徒町站一帶，離飯店步行約 10 分鐘左右（距離為估計，請以地圖為準）。資料來自 2026 年整理頁，營業時間未列出。',items:[
   {n:'北海道マルハ酒場 御徒町二号店',t:'海鮮・居酒屋',a:'東京都台東区（御徒町站南口）',d:'御徒町站南口步行約 1 分鐘，海鮮與牛丼，個室完備，晚餐約 ¥2,000–2,999，價格親民。',q:'北海道マルハ酒場 御徒町二号店'},
   {n:'鳥どり酒場',t:'燒鳥・日本酒',a:'東京都台東区（御徒町站周邊）',d:'御徒町站步行約 2 分鐘，燒鳥與日本酒，有個室，約 ¥2,000–2,999。',q:'鳥どり酒場 御徒町'},
   {n:'全席個室 鮨と酒 魚縁',t:'壽司・海鮮',a:'東京都台東区（御徒町站周邊）',d:'全部是個室，適合 9 人與長輩，海鮮壽司約 ¥4,000–4,999。',q:'全席個室 鮨と酒 魚縁 御徒町'},
   {n:'博多前炉ばた 一承 東京上野',t:'和食・もつ鍋',a:'東京都台東区上野',d:'和食居酒屋、もつ鍋、海鮮，個室多數，晚餐約 ¥5,000–5,999；離飯店較遠，出發前請看地圖。',q:'博多前炉ばた 一承 東京上野'}],
-  tip:'週六晚上 9 人很難臨時入座，請先訂位並確認有大桌或個室。想吃清淡的人可選壽司或燒鳥。方案 B 看東京車站夜景的備案餐廳見下一個區塊。'},
- {id:'d2dinnerC',group:'d2dinner',day:2,re:/^晚餐$/,spot:'dinner:2027-01-02',mode:'transit',from:'villa',to:'villa',nameF:'從飯店',nameT:'回飯店',title:'方案 B 晚餐推薦｜東京車站丸之內燈飾＋備案餐廳',lead:'御徒町站搭 JR 約 10 分鐘（估計）到東京站。先看夜景再吃，或先吃再看；建議 21:30 前離開，回程電車較不擠。',items:[
-  {sight:true,n:'丸之內仲通り 燈飾（2026–27）',t:'夜景',a:'東京都千代田区丸の内（丸之內仲通）',d:'2026/11/12–2027/2/14，每天約 16:00–23:00 點燈，仲通り全長約 1.2 公里。行幸通り（東京車站正面）的燈飾與聖誕市集已於 12/25 結束，1/2 看不到。',q:'丸の内仲通り',imgq:'丸の内イルミネーション 2026 丸の内仲通り',photo:'marunouchi.jpg'},
-  {sight:true,n:'東京車站 丸之內站舍',t:'夜景',a:'東京都千代田区丸の内1丁目',d:'紅磚站舍是東京車站最經典的畫面，夜間通常有打光（以現場為準），從行幸通り入口拍攝最完整。',q:'東京駅 丸の内駅舎',imgq:'東京駅 丸の内駅舎 夜景',photo:'tokyo-station.jpg'},
-  {n:'石庫門 オアゾ丸の内店',t:'中華',a:'東京都千代田区丸の内1丁目（OAZO）',d:'丸之內北口步行約 1 分鐘，中華料理，約 ¥3,000–3,999，菜色多、適合 9 人分食。',q:'石庫門 オアゾ丸の内店'},
-  {n:'ビストロ・クレアンテ・トウキョウ',t:'洋食',a:'東京駅一番街 B1',d:'在東京站內的東京駅一番街 B1，洋食，約 ¥1,000–1,999，價位低、不用出站。',q:'ビストロ・クレアンテ・トウキョウ 東京駅一番街'},
-  {n:'極味や 東京駅店',t:'漢堡排',a:'東京駅 グランスタ（站內八重洲側）',d:'站內，漢堡排，約 ¥1,000–1,999。位在八重洲側，離丸之內仲通り要走 5–10 分鐘。',q:'極味や 東京駅店'},
-  {n:'四川豆花飯荘 東京店',t:'四川料理',a:'東京都千代田区丸の内1-5-1 新丸ビル 6F',d:'新丸之內大樓 6 樓，四川料理，價位較高（約 ¥10,000–14,999），想吃正式一點時選。',q:'四川豆花飯荘 東京店 新丸ビル'}],
-  tip:'週六晚上與年初人潮多，餐廳請先訂位，9 人可分 2–3 組。營業時間我沒查到，年始請用 Google 地圖確認。餐廳資料來自 2024 年整理頁，可能與現況不同。'},
+  tip:'週六晚上 9 人很難臨時入座，請先訂位並確認有大桌或個室。想吃清淡的人可選壽司或燒鳥。'},
+
+
+
+
+
+
+
+
  {id:'d4walk',day:4,re:/^飯店周邊散步/,kind:'walk',noPick:true,mode:'walking',from:'villa',to:'villa',nameF:'從飯店',nameT:'回飯店',title:'飯店周邊散步建議（步行 10 分鐘內，不跑遠）',lead:'08:00–08:45 只在飯店附近走一圈，09:15 要 Check-out。以下距離為估計，請以 Google 地圖為準，來回超過 25 分鐘就不建議去。',items:[
   {n:'鳥越神社',t:'神社・自由參拜',a:'東京都台東区鳥越2丁目4-1',d:'下町的老神社，可自由參拜；社務所 9:00–17:00。早上人少，適合新年第一週的短程散步。',q:'鳥越神社'},
   {n:'鳥越おかず横丁',t:'昭和商店街',a:'東京都台東区鳥越（新御徒町站步行約 8 分）',d:'保留昭和風情的小菜商店街，只適合看街景；早上多數店家還沒開。',q:'鳥越おかず横丁'},
@@ -2977,6 +3038,7 @@ function applyMapOverride(m,it){
   jset(KEY_MAP,md);
 }
 function build(m){
+  if(m.id==='d1lunch'&&lake.isShrine())m={...m,from:'oshino',to:'arakura',nameF:'從忍野八海',nameT:'再往新倉',lead:'12:10 就近吃午餐，13:00 搭車去新倉。請先確認 9 人座位。'};
   if(m.id==='d1lunch'&&lake.isMusic()){
     const early=lake.early();
     m={...m,from:early?'oshino':'hannoki',nameF:early?'從忍野八海':'從資料館',to:'music',nameT:'再往美術館',lead:(early?'12:10':'12:45')+' 午餐，預計 '+(early?'13:00':'13:35')+' 出發去美術館。先確認 9 人候位時間。'};
@@ -2988,6 +3050,9 @@ function build(m){
   }else if(m.id==='d2lunch'&&['boat','both'].includes(lake.mode())){
     const from=lake.mode()==='both'?'heritage':'cookie';
     m={...m,from,nameF:from==='heritage'?'從遺產中心':'從山麓餅乾店',title:'午餐推薦｜河口湖周邊',lead:'11:25 用餐，出發前先確認 9 人座位。回程塞車時可跳過神社。'};
+  if(m.id==='d2lunch'&&!lake.kawaguchi()&&!lake.warm(lake.mode())){
+    m={...m,to:'villa',nameT:'直返上野',title:'午餐｜河口湖船津一帶',lead:'11:25 集合用餐，12:25 往上野。請先確認 9 人座位，排隊太久就外帶。',items:m.items.map((x,i)=>i===2?{...x,d:'在河口湖北岸，返程會繞路。趕時間優先選前兩間。'}:x)};
+  }
   }
   const saved=picks()[m.id],sel=m.items[saved]?saved:null;
   const d=document.createElement('details');d.className='meal-picks'+(sel!=null?' has-pick':'')+(m.kind?' k-'+m.kind:'');d.dataset.mid=m.id;
@@ -3060,10 +3125,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </script>
 <script>
 (()=>{'use strict';
-const NS='tokyoFamilyTrip2027.v18',previousNS='tokyoFamilyTrip2027.v17',legacyNS='tokyoFamilyTrip2027.v1'; const cats=['早餐','午餐','晚餐','點心飲料','交通','購物','門票','住宿','其他']; const money=n=>Math.round(n).toLocaleString('zh-TW'); const id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7); const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const dinnerNote='晚餐依體力二選一。方案 A 在飯店附近用餐，方案 B 到東京車站用餐、欣賞丸之內燈飾。';
+const NS='tokyoFamilyTrip2027.v20',v19NS='tokyoFamilyTrip2027.v18',previousNS='tokyoFamilyTrip2027.v17',legacyNS='tokyoFamilyTrip2027.v1'; const cats=['早餐','午餐','晚餐','點心飲料','交通','購物','門票','住宿','其他']; const money=n=>Math.round(n).toLocaleString('zh-TW'); const id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7); const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dinnerNote='1/2 是回東京的車流尖峰。預留 18:30 從飯店步行至上野六丁目 1 號店。房家 19:00 改訂待確認。';
 const tokyoDay={
-  date:'2027-01-03',label:'1/3（日）',theme:'上野御徒町 → 淺草 → 東京車站 → 澀谷・原宿 → 新宿 → 上野',
+  date:'2027-01-03',label:'1/3（日）',theme:'上野御徒町 → 淺草 → 東京車站 → 澀谷・原宿 → 新宿晚餐 → 新御徒町',
   transport:'電車＋步行＋計程車',hours:'',depart:'08:00',hotel:'Villa Fontaine Tokyo Ueno Okachimachi｜東京都台東區小島2-4-4',
   notes:'行程可彈性調整：任何一站都能提早離開或略過，直接前往下一站（旅途模式可按「跳過此站」）。全家一起走、一起休息。搭計程車時由家人叫車、向司機確認目的地並陪長輩同車。9 人分 3 台，每車都要有會帶路的家人。若人手不足，就一起休息或縮短行程。',
   events:[
@@ -3083,14 +3148,17 @@ const tokyoDay={
     ['15:15–15:55','FREAK’S STORE 澀谷店｜從 Hikarie 一起慢慢走到神南，預留約 15 分鐘步行。','','full'],
     ['15:55–16:25','計程車到原宿｜搭電車需先走回澀谷站。請司機依管制在原宿站附近可停靠處下車，等齊再走。','','full'],
     ['16:25–16:40','原宿・竹下通｜入口拍照，若人潮多就直接進原宿站搭車。','flex','full'],
-    ['16:40–17:00','原宿 → 新宿｜JR 山手線往新宿方向，出站往西口。','','full'],
+    ['16:40–17:00','原宿 → 新宿｜JR 山手線往新宿方向，出站往東口。','','full'],
     ['15:15–16:20','澀谷室內休息｜全家留在 Hikarie，多休息一小時，今天略過神南和原宿。','','direct'],
     ['16:20–17:00','澀谷 → 新宿｜全家一起到澀谷站，搭 JR 山手線往新宿方向，不必轉車。','','direct'],
-    ['17:00–17:45','新宿逛街｜在西口附近短逛或一起找座位休息。17:45 前到新宿西口站 E01，留意與新宿站 E27 不同。',''],
-    ['17:56–18:13','新宿西口 → 上野御徒町｜搭大江戶線往飯田橋、兩國方向，E01 → E09 直達。下一班 18:02。',''],
-    ['18:13–18:30','一起步行到房家｜往 JR 御徒町站方向出站，慢慢走到上野 6-6-6，認明 1 號店。',''],
-    ['18:45','燒肉房家一頭牛｜上野6丁目1號店・已訂位','must'],
-    ['20:00 後','晚餐後回飯店｜全家一起慢慢走回上野御徒町飯店，預留 15–20 分鐘。若長輩走不動，再由家人陪同搭車。','']
+    ['17:00–18:10','新宿逛街｜從 JR 東口往新宿三丁目走，選 LUMINE EST 或紀伊國屋書店。18:10 在紀伊國屋新宿本店一樓入口集合。',''],
+    ['18:10–18:30','步行到新宿三丁目｜一起走到伊勢丹對面 Rainbow Village，預留時間等電梯、上 7 樓。',''],
+    ['18:30–20:10','新宿晚餐｜推薦 MO-MO-PARADISE 新宿明治通店，壽喜燒或涮涮鍋 100 分鐘。9 人尚未訂位。',''],
+    ['20:10–21:00','晚餐後回飯店｜新宿三丁目搭都營新宿線往本八幡，在森下轉大江戶線往兩國、上野御徒町方向，新御徒町下車，從 A2 步行回飯店。','']
+
+
+
+
   ]
 };
 const defaults={mode:'admin',rate:0.22,members:Array.from({length:9},(_,i)=>({id:'m'+(i+1),name:'成員 '+(i+1),active:true})),expenses:[],favorites:[],selectedDay:0,
@@ -3223,7 +3291,7 @@ const routeReview = {
     ["東京鐵塔 → 麻布台之丘（備案）","從東京車站搭計程車到鐵塔，再搭到麻布台。",[["鐵塔交通","https://www.tokyotower.co.jp/access/index.html"]]],
     ["麻布台之丘 → 澀谷（備案）","從六本木一丁目站搭南北線，溜池山王站轉銀座線。渋 88 公車在 13:10–13:55 可能因賽事臨時停等，因此優先搭地鐵。",[["麻布台之丘交通","https://www.azabudai-hills.com/access/"],["轉乘電梯","https://www.tokyometro.jp/station/tameike-sanno/accessibility/index.html"],["都營巴士公告","https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026122112959_h.html"],["HARBS 分店","https://www.harbs.co.jp/shop_kanto/"]]],
     ["澀谷 → 新宿","在澀谷先看體力。想去神南和原宿，可搭計程車銜接兩地，竹下通禁止車輛進入。若人多或疲累，大家可一起從澀谷站直達新宿。",[["澀谷店","https://www.daytona-park.com/store/shibuya"],["原宿車輛管制","https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/harajuku/about_ps/kisei_meiji.html"]]],
-    ["新宿西口 → 上野御徒町 → 房家","從 E01 搭大江戶線直達 E09。預留出站、等電梯和步行時間。18:45 房家上野六丁目 1 號店已訂位。",[["新宿站與新宿西口站","https://www.kotsu.metro.tokyo.jp/subway/map/shinjyuku.html"],["大江戶線假日班表","https://www.kotsu.metro.tokyo.jp/subway/timetable/oedo/E01BH.html"],["房家店址","https://www.bou-ya.com/information/176.html"]]]
+    ["新宿東口 → 新宿三丁目 → 新御徒町","新宿吃完再搭車，森下轉大江戶線。餐費為參考價，9 人席位未確認。",[["MOMO 套餐","https://www.tablecheck.com/ja/shops/nabezo-shinjukumeiji/reserve"],["新年營業","https://tabelog.com/tokyo/A1304/A130401/13171065/"],["木曽路","https://navi.kisoji.co.jp/shop/K226"],["新宿三丁目站","https://www.kotsu.metro.tokyo.jp/subway/stations/shinjuku-sanchome.html"],["森下站","https://www.kotsu.metro.tokyo.jp/subway/stations/morishita.html"]]]
   ],
   "2027-01-04": [
     ["飯店 → 鳥越神社周邊 → 飯店","改為飯店周邊短程散步：鳥越神社方向約 10 分鐘內（距離為估計，請以 Google 地圖為準），08:45 前回飯店，不去上野公園。",[["鳥越神社（Google 地圖）","https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E8%B6%8A%E7%A5%9E%E7%A4%BE"]]],
@@ -3232,6 +3300,7 @@ const routeReview = {
 };
 function routeReviewHTML(date) {
   let rows=routeReview[date];
+  if(date===lake.parkDate&&lake.isShrine())rows=[rows[0],['忍野八海 → 下吉田','午餐後前往新倉，參拜優先。步行範圍視下車點而定。',[['神社交通','https://www.arakurafujisengen.com/blank-2'],['初詣公告','https://www.fujiyoshida.net/feature/index.php?p=hatsumoude'],['步行路線','https://www.fujiyoshida.net/course/index.php?p=course-365']]],['下吉田 → 山中湖','14:50 上車，預留 50 分鐘車程及 50 分鐘入住緩衝。',[['停車及巴士規定','https://www.city.fujiyoshida.yamanashi.jp/page/13101.html'],['富士松園酒店','https://fujimatsuzono.com/']]]];
   if(date===lake.parkDate&&lake.isMusic()){
     rows=[rows[0],[lake.early()?'忍野八海 → 午餐 → 美術館':'忍野八海 → 資料館 → 午餐 → 美術館','午餐後直往河口湖北岸，不加停大石公園。',[['忍野村公告',lake.oshinoOpen],['元旦開館公告',lake.musicOpen],['美術館交通','https://kawaguchikomusicforest.jp/access/']]],
     ['美術館 → 山中湖飯店','最晚 15:10 出發，預留 50 分鐘車程、30 分鐘緩衝。',[['富士松園酒店','https://fujimatsuzono.com/']]]];
@@ -3244,6 +3313,11 @@ function routeReviewHTML(date) {
       ['熱午餐 → 上野','12:25 直接返東京，視路況調整。',[['步成年初營業',lake.funari],['步成河口湖店','https://www.funari.jp/shop/kawaguchiko_yamanakako'],['小作河口湖店','https://www.kosaku.co.jp/tenpo-kawagutikoten']]]
     ];
   }
+  if(date===lake.date){
+    rows=rows.slice();
+    if(!lake.kawaguchi()&&!lake.warm(lake.mode()))rows[1]=['午餐 → 上野','12:25 離開河口湖，路況不佳可提早出發。',[['年節路況預報','https://www.c-nexco.co.jp/corporate/pressroom/news_release/6725.html'],['即時高速路況','https://www.drivetraffic.jp/']]];
+    rows.push(['上野飯店 → 房家','步行預留 20 分鐘，18:50 前到店。19:00 改訂待確認。',[['房家預約與聯絡','https://www.bou-ya.com/yoyaku']]]);
+  }
   if(!rows)return '';
   const list=rows.map(([title,note,sources])=>{
     const links=sources.map(([label,url])=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>').join(' ・ ');
@@ -3253,17 +3327,44 @@ function routeReviewHTML(date) {
     '<p>車程區間為規劃估計；未定店家、接送點與當日路況會影響實際時間。班表、航班及營業狀態以當日公告或訂位為準。</p><ul>'+list+'</ul></details>';
 }
 const CLEAN_TEMPLATE='<!doctype html>'+document.documentElement.outerHTML;let state=window.__PUBLIC_DATA__?{...structuredClone(defaults),...window.__PUBLIC_DATA__,mode:'viewer',expenses:[],favorites:[],checkDone:{}}:reviseV4(reviseRoutePlan(reviseSchedule(load())));
-// Correct only legacy Day 3 dinner wording, including previously saved itineraries.
-const dinnerDay=state.days.find(day=>day.date==='2027-01-02');
-if(dinnerDay){
-  if(/^晚餐採 A／(?:B／)?C 彈性方案/.test(dinnerDay.notes))
-    dinnerDay.notes=dinnerDay.notes.replace(/^晚餐採 A／(?:B／)?C 彈性方案(?:（原方案 B 已刪除[^）]*）|，方案 A 優先推薦)。/, '晚餐採 A／B 彈性方案。').replace(/C 去東京車站/,'B 去東京車站');
-  for(const event of dinnerDay.events){
-    if(event.title.startsWith('晚餐｜依體力選擇'))
-      event.title=event.title.replace(/A／(?:B／)?C 方案（A 飯店附近・C 東京車站丸之內燈飾）|A／(?:B／)?C 方案/,'A／B 方案（A 飯店附近・B 東京車站＋丸之內燈飾）');
+// Upgrade only the original itinerary entries. Keep custom stops, receipts and notes.
+if(!state.tripV20){
+  state.parkMode='shrine';
+  state.kawaguchi=false;
+  const day=state.days.find(d=>d.date===lake.date);
+  if(day){
+    if(!day.notes||/^(晚餐依體力二選一|晚餐採 A|包車預計 18:30 結束)/.test(day.notes))day.notes=dinnerNote;
+    for(const e of day.events){
+      if(e.title==='飯店休息｜整理行李'&&e.time==='18:30–19:00')Object.assign(e,{time:'18:30–18:50',title:'飯店 → 上野六丁目｜預留 20 分鐘步行到房家，提前 10 分鐘到店。若塞車，先打電話聯絡餐廳。'});
+      if(/^晚餐｜依體力選擇/.test(e.title))Object.assign(e,{time:'19:00–20:30',title:'晚餐｜房家燒肉・上野六丁目 1 號店。9 人改訂待確認，請勿走到 2 號店。',tag:'must'});
+      if(e.title==='返回飯店休息｜不安排固定夜間行程')Object.assign(e,{time:'20:30–20:50',title:'晚餐後回飯店｜步行回上野御徒町飯店，早點休息。'});
+    }
   }
+  const city=state.days.find(d=>d.date===lake.cityDate);
+  if(city){
+    city.theme=city.theme.replace('新宿 → 上野','新宿晚餐 → 新御徒町');
+    const next=updatedDays.find(d=>d.date===lake.cityDate).events.slice(-4);
+    city.events=city.events.flatMap(e=>{
+      if(/^(新宿西口 → 上野御徒町|一起步行到房家)/.test(e.title))return [];
+      if(/^新宿逛街｜在西口/.test(e.title))return structuredClone(next.slice(0,2));
+      if(/^燒肉房家一頭牛/.test(e.title))return structuredClone(next[2]);
+      if(/^晚餐後回飯店｜全家一起慢慢走/.test(e.title))return structuredClone(next[3]);
+      if(/^原宿 → 新宿/.test(e.title))e.title=e.title.replace('出站往西口','出站往東口');
+      return e;
+    });
+  }
+  state.tripV20=true;
 }
-function load(){try{const x=JSON.parse(localStorage.getItem(NS)??localStorage.getItem(previousNS)??localStorage.getItem(legacyNS));if(x&&x.version===1){const data=x.data;if(data.itineraryVersion!==2){data.days=structuredClone(updatedDays);data.itineraryVersion=2;data.transports=data.transports||structuredClone(defaults.transports);['包車 8 小時｜08:30–16:30','包車 10 小時｜08:30–18:30','機場接送｜09:30 出發'].forEach((base,i)=>{data.transports[i]=data.transports[i]||structuredClone(defaults.transports[i]);data.transports[i].base=base});}
+
+
+
+
+
+
+
+
+
+function load(){try{const x=JSON.parse(localStorage.getItem(NS)??localStorage.getItem(v19NS)??localStorage.getItem(previousNS)??localStorage.getItem(legacyNS));if(x&&x.version===1){const data=x.data;if(data.itineraryVersion!==2){data.days=structuredClone(updatedDays);data.itineraryVersion=2;data.transports=data.transports||structuredClone(defaults.transports);['包車 8 小時｜08:30–16:30','包車 10 小時｜08:30–18:30','機場接送｜09:30 出發'].forEach((base,i)=>{data.transports[i]=data.transports[i]||structuredClone(defaults.transports[i]);data.transports[i].base=base});}
     // Migrate only the revised day and the new airport meeting. Keep unrelated saved data.
     if(!data.tokyoDayV18){
       const index=data.days.findIndex(d=>d.date===tokyoDay.date);
@@ -3308,9 +3409,9 @@ function load(){try{const x=JSON.parse(localStorage.getItem(NS)??localStorage.ge
 lake.bind(()=>state);
 function lakeOverview(){
   const parkCell=document.querySelector('#tripOverview [data-overview="1"] td:nth-child(2)');
-  if(parkCell)parkCell.textContent='忍野八海、'+(lake.isMusic()?'音樂與森林美術館':'大石公園')+'、山中湖';
+  if(parkCell)parkCell.textContent='忍野八海、'+lake.parkName()+'、山中湖';
   const cell=document.querySelector('#tripOverview [data-overview="2"] td:nth-child(2)');
-  if(cell)cell.textContent=lake.mode()==='normal'?'纜車、遊覽船、淺間神社、返回上野':lake.options[lake.mode()][1]+(lake.warm(lake.mode())?'、直返上野':'、淺間神社（彈性）、返回上野');
+  if(cell)cell.textContent=lake.options[lake.mode()][1]+(lake.kawaguchi()?'、河口淺間神社':'')+'、上野房家';
   const city=document.querySelector('#tripOverview [data-overview="3"]');
   const day=state.days.find(d=>d.date===lake.cityDate);
   if(city&&day){
@@ -3348,6 +3449,11 @@ document.addEventListener('click',ev=>{
     panel.querySelector('[aria-pressed=true]').focus({preventScroll:true});
     return;
   }
+  if(ev.target.closest('[data-kawaguchi]')){
+    state.kawaguchi=ev.target.checked;save();renderItinerary();renderHome();lakeOverview();
+    window.dispatchEvent(new Event('lakechange'));
+    document.querySelector('[data-kawaguchi]')?.focus({preventScroll:true});return;
+  }
   const park=ev.target.closest('button[data-park]'),early=ev.target.closest('[data-early]');
   if(park||early){
     if(park&&park.getAttribute('aria-pressed')==='true')return;
@@ -3356,7 +3462,7 @@ document.addEventListener('click',ev=>{
     save();renderItinerary();renderHome();lakeOverview();
     window.dispatchEvent(new Event('lakechange'));
     document.querySelector(early?'#lakePlan [data-early]':'#lakePlan [aria-pressed=true]').focus({preventScroll:true});
-    toast(lake.isMusic()?(lake.early()?'已改為 13:40 入館':'已改為 14:10 入館'):'已恢復大石公園行程');
+    toast(lake.isShrine()?'已選新倉，12:10 提早午餐':lake.isMusic()?(lake.early()?'已改為 13:40 入館':'已改為 14:10 入館'):'已恢復大石公園行程');
     return;
   }
   const b=ev.target.closest('button[data-lake]');
@@ -3388,7 +3494,7 @@ function tabs(el){
 }
 function eventHTML(e,editable=false){
   const [title,...summary]=String(e.title??'').split('｜');
-  return `<div class="event${e.temporary?' lake-stop':''}"><div class="event-head"><div><b>${esc(e.time)}</b>${e.temporary?'<span class="lake-caption">備案</span>':''}<div class="event-title">${esc(title)}</div>${summary.length?`<p class="event-subtitle">${esc(summary.join('｜'))}</p>`: ''}</div><div>${e.tag==='flex'?`<span class="tag ${e.tag}">彈性安排</span>`:''}${editable&&!e.temporary?`<details class="event-menu"><summary aria-label="行程操作">⋯</summary><button class="btn sm edit-event" data-id="${e.id}">編輯</button> <button class="btn sm danger del-event" data-id="${e.id}">刪除</button></details>`:''}</div></div></div>`}
+  return `<div class="event${e.temporary?' lake-stop':''}"><div class="event-head"><div><b>${esc(e.time)}</b>${e.temporary?'<span class="lake-caption">備案</span>':''}<div class="event-title">${esc(title)}</div>${summary.length?`<p class="event-subtitle">${esc(summary.join('｜'))}</p>`: ''}</div><div>${e.tag==='flex'?`<span class="tag ${e.tag}">彈性安排</span>`:''}${editable&&!e.temporary&&!e.projected?`<details class="event-menu"><summary aria-label="行程操作">⋯</summary><button class="btn sm edit-event" data-id="${e.id}">編輯</button> <button class="btn sm danger del-event" data-id="${e.id}">刪除</button></details>`:''}</div></div></div>`}
 function renderHome(){
   const all=Object.entries(state.checks).flatMap(([group,items])=>items.map(item=>group+'::'+item));
   const progress='待辦已完成 '+all.filter(key=>state.checkDone[key]).length+'／'+all.length;
@@ -3815,7 +3921,7 @@ document.querySelector('#exportCsvBtn').onclick=()=>{const dayNo=d=>{const i=sta
 document.querySelector('#backupBtn').onclick=()=>download('tokyo-family-trip-2027-backup.json',JSON.stringify({schema:'tokyo-family-trip-2027',version:1,exportedAt:new Date().toISOString(),data:state},null,2));
 document.querySelector('#restoreBtn').onclick=()=>document.querySelector('#restoreFile').click();document.querySelector('#restoreFile').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(x.schema!=='tokyo-family-trip-2027'||x.version!==1||!x.data?.days||!Array.isArray(x.data.members)||x.data.members.length!==9)throw Error();if(confirm('還原會覆蓋目前資料，確定繼續？')){state=x.data;save();location.reload()}}catch{toast('備份格式不正確')}e.target.value=''};
 document.querySelector('#publicBtn').onclick=()=>{
-  const pub={cityRoute:state.cityRoute,cityTower:state.cityTower,rate:state.rate,parkMode:lake.isMusic()?"music":"oishi",parkEarly:lake.early(),lakeMode:lake.mode(),days:state.days,hotels:state.hotels,transports:state.transports,selectedDay:state.selectedDay};
+  const pub={cityRoute:state.cityRoute,cityTower:state.cityTower,rate:state.rate,tripV20:true,kawaguchi:lake.kawaguchi(),parkMode:lake.isShrine()?"shrine":lake.isMusic()?"music":"oishi",parkEarly:lake.early(),lakeMode:lake.mode(),days:state.days,hotels:state.hotels,transports:state.transports,selectedDay:state.selectedDay};
   const literal=value=>JSON.stringify(value).replaceAll('<','\\u003c');
   const tag='<script>window.__PUBLIC_DATA__='+literal(pub)+';window.__HERO_ASSETS__='+literal(window.__HERO_ASSETS__||{})+';<\/script>';
   const html=CLEAN_TEMPLATE.replace(/<script type="application\/json" id="walletSeed">[\s\S]*?<\/script>/,'').replace(/<script id="heroAssetBundle"[^>]*>[\s\S]*?<\/script>/,'').replace('</head>',()=>tag+'</head>');
@@ -3871,7 +3977,7 @@ function mountTokyoPoster(){
   }
 
 }
-function addTripOverview(){const rows=[['12/31（四）','桃園 → 成田、成田市區','飛機、電車','Hotel Welco Narita'],['1/1（五）','忍野八海、大石公園、山中湖','包車 8 小時','富士松園酒店'],['1/2（六）','纜車、遊覽船、淺間神社、返回上野','包車 10 小時','Villa Fontaine Ueno'],['1/3（日）','上野御徒町飯店、淺草、東京車站、澀谷・原宿、新宿、上野','電車、步行、計程車','Villa Fontaine Ueno'],['1/4（一）','上野、成田機場、返回桃園','包車、飛機','—']];const body=rows.map((r,day)=>'<tr data-overview="'+day+'">'+r.map((v,i)=>'<td'+(i===0?'><button type="button" aria-label="查看第 '+(day+1)+' 天行程">':'>')+esc(v)+(i===0?'</button>':'')+'</td>').join('')+'</tr>').join('');const html='<div class="card c8"><div class="tablewrap"><table><thead><tr><th>日期</th><th>主要行程</th><th>交通</th><th>住宿</th></tr></thead><tbody>'+body+'</tbody></table></div></div><div class="card c4 pink notice"><span class="small">FIXED TIME</span><h3>重要時間</h3><p><b>12/31</b> 桃園 T2 集合　11:30</p><p><b>12/31</b> CI108　14:25</p><p><b>1/1</b> 包車　08:30–16:30</p><p><b>1/2</b> 包車　08:30–18:30</p><p><b>1/3</b> 燒肉房家　18:45</p><p><b>1/4</b> 機場包車　09:30</p><p><b>1/4</b> CI101　14:35</p></div>';document.querySelector('#tripOverview').innerHTML=html;
+function addTripOverview(){const rows=[['12/31（四）','桃園 → 成田、成田市區','飛機、電車','Hotel Welco Narita'],['1/1（五）','忍野八海、新倉富士淺間神社、山中湖','包車 8 小時','富士松園酒店'],['1/2（六）','纜車、遊覽船、上野房家','包車 10 小時','Villa Fontaine Ueno'],['1/3（日）','上野御徒町飯店、淺草、東京車站、澀谷・原宿、新宿晚餐、新御徒町','電車、步行、計程車','Villa Fontaine Ueno'],['1/4（一）','上野、成田機場、返回桃園','包車、飛機','—']];const body=rows.map((r,day)=>'<tr data-overview="'+day+'">'+r.map((v,i)=>'<td'+(i===0?'><button type="button" aria-label="查看第 '+(day+1)+' 天行程">':'>')+esc(v)+(i===0?'</button>':'')+'</td>').join('')+'</tr>').join('');const html='<div class="card c8"><div class="tablewrap"><table><thead><tr><th>日期</th><th>主要行程</th><th>交通</th><th>住宿</th></tr></thead><tbody>'+body+'</tbody></table></div></div><div class="card c4 pink notice"><span class="small">FIXED TIME</span><h3>重要時間</h3><p><b>12/31</b> 桃園 T2 集合　11:30</p><p><b>12/31</b> CI108　14:25</p><p><b>1/1</b> 包車　08:30–16:30</p><p><b>1/2</b> 包車　08:30–18:30</p><p><b>1/2</b> 房家　19:00 待改訂</p><p><b>1/3</b> 新宿壽喜燒　18:30 推薦</p><p><b>1/4</b> 機場包車　09:30</p><p><b>1/4</b> CI101　14:35</p></div>';document.querySelector('#tripOverview').innerHTML=html;
   lakeOverview();
   document.querySelector('#tripOverview tbody').onclick=e=>{
     const row=e.target.closest('tr[data-overview]');
@@ -3881,7 +3987,7 @@ function addTripOverview(){const rows=[['12/31（四）','桃園 → 成田、�
     document.querySelector('#dayTabs .active')?.focus({preventScroll:true});
   };
 }
-function addDayExtras(){if(state.selectedDay!==2)return;const grid=document.querySelector('#itineraryView>.grid');if(!grid||grid.querySelector('#day3Options'))return;grid.insertAdjacentHTML('beforeend','<div id="day3Options" class="card c12"><span class="small">FLEXIBLE DINNER PLANS</span><h2>Day 3 晚餐彈性備案 <span class="tag flex">依體力決定</span></h2><p class="small">在「晚餐」行程中點開各方案，即可查看推薦餐廳。</p><div class="grid"><div class="card c6 green"><span class="tag must">方案 A・優先推薦</span><h3>飯店附近用餐</h3><p><b>19:00–20:30</b><br>新御徒町、御徒町附近<br>步行為主｜日式料理、居酒屋、燒鳥</p><p class="small">長途車程後減少移動，讓長輩早點休息。</p></div><div class="card c6 blue"><span class="tag flex">方案 B</span><h3>東京車站＋丸之內燈飾</h3><p><b>視抵達及體力決定</b><br>從御徒町搭 JR 前往東京站（車上約 10 分鐘，估計）<br>丸之內仲通り燈飾 2026/11/12–2027/2/14，每天約 16:00–23:00</p><p class="small">行幸通り的燈飾已於 12/25 結束。<a target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=%E4%B8%B8%E3%81%AE%E5%86%85%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+2026+%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A">看照片</a>　<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A">看地圖</a></p></div></div></div>')}
+
 function startWeather(){
   document.querySelector('#weather .wx-foot').insertAdjacentHTML('beforebegin',lake.jump({date:lake.date}));
   const card=document.getElementById('weather'),picker=card.querySelector('select');
@@ -3986,7 +4092,7 @@ function startWeather(){
   update();
 }
 
-enhancePhraseCopy();addTripOverview();addDayExtras();mountTokyoPoster();startWeather();new MutationObserver(enhancePhraseCopy).observe(document.querySelector('#phrases'),{childList:true});new MutationObserver(addDayExtras).observe(document.querySelector('#itineraryView'),{childList:true,subtree:true});
+enhancePhraseCopy();addTripOverview();mountTokyoPoster();startWeather();new MutationObserver(enhancePhraseCopy).observe(document.querySelector('#phrases'),{childList:true});
 })();
 </script>
 
